@@ -1,0 +1,15 @@
+<h2>{{ p.category }}</h2>
+<img src="{{ p.detected_image.url|default:p.original_image.url }}" width="400">
+<p><strong>Price:</strong> ₹{{ p.price }}</p>
+{% if p.price_tag == 'overpriced' %}
+    <div class="alert alert-warning py-2 mt-2 mb-3">
+        <strong>Price Note:</strong> Listed more than 20% above the average market value for this model.
+    </div>
+{% elif p.price_tag == 'underpriced' %}
+    <div class="alert alert-info py-2 mt-2 mb-3">
+        <strong>Deal Alert:</strong> Listed more than 20% below the average market value.
+    </div>
+{% endif %}
+<p><strong>Seller:</strong> {{ p.seller_name }}</p>
+<p><strong>Phone:</strong> {{ p.country_code }} {{ p.mobile }}</p>
+<p><strong>Description:</strong> {{ p.description }}</p>

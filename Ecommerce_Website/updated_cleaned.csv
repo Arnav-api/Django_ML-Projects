@@ -1,0 +1,1473 @@
+Unnamed: 0,company,Price,Ram,internal,is_expandable,expandable_upto,display_inch,is_retina_display,display_type,rear_camera,front_camera,Battery,Processor_type,phone_model
+0,apple,57999.0,4,128,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14
+1,apple,58999.0,4,128,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14
+4,apple,65999.0,4,128,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14 Plus
+6,apple,64999.0,4,128,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14 Plus
+7,apple,77900.0,4,128,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15
+10,apple,68999.0,4,256,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14
+12,apple,42999.0,4,64,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12
+13,apple,87900.0,4,256,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15
+15,apple,87900.0,4,128,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Plus
+16,apple,48999.0,4,128,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12
+22,apple,130990.0,4,128,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro
+23,apple,131990.0,4,128,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro
+27,apple,88999.0,4,512,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14
+30,apple,58900.0,4,128,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13
+31,apple,141900.0,4,256,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro
+35,apple,43900.0,4,64,0,256,6.1,1,HD,12,12.0,3000,Bionic Chip,iPhone 11
+36,apple,156900.0,4,256,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro Max
+38,apple,68900.0,4,256,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13
+45,apple,97900.0,4,256,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Plus
+46,apple,169900.0,4,1,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro
+50,apple,149900.0,4,512,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro
+52,apple,196900.0,4,1,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro Max
+54,apple,179900.0,4,1,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro Max
+58,apple,117900.0,4,512,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Plus
+63,apple,180990.0,4,1,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro
+66,apple,161990.0,4,512,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro
+67,apple,87990.0,4,512,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13
+69,apple,176900.0,4,512,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15 Pro Max
+75,apple,63999.0,4,256,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12
+80,apple,95999.0,4,512,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14 Plus
+86,apple,107900.0,4,512,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 15
+87,apple,95699.0,4,64,0,256,6.5,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro Max
+89,apple,127999.0,4,128,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro Max
+105,apple,48900.0,4,128,0,256,6.1,1,HD,12,12.0,3000,Bionic Chip,iPhone 11
+111,apple,91999.0,4,512,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 mini
+112,apple,49900.0,4,64,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE 3rd Gen
+117,apple,129900.0,4,256,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro
+118,apple,42999.0,4,128,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 mini
+132,apple,48999.0,4,64,0,256,5.5,1,HD,8,1.2,3000,Bionic Chip,iPhone 6 Plus
+135,apple,25000.0,4,16,0,256,4.0,1,HD,8,1.2,3000,other,iPhone 5s
+136,apple,109900.0,4,64,0,256,6.5,1,HD,12,7.0,3000,Bionic Chip,iPhone XS Max
+139,apple,75999.0,4,256,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 14 Plus
+141,apple,177999.0,4,1,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro Max
+145,apple,54900.0,4,128,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE 3rd Gen
+147,apple,36999.0,4,64,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 mini
+151,apple,41699.0,4,128,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+154,apple,129900.0,4,256,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro Max
+160,apple,36999.0,4,64,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 mini
+161,apple,41900.0,4,16,0,256,4.0,1,HD,8,1.2,3000,Bionic Chip,iPhone 5C
+163,apple,14999.0,4,8,0,256,4.0,1,HD,8,1.2,3000,Bionic Chip,iPhone 5C
+165,apple,53500.0,4,32,0,256,4.0,1,HD,8,1.2,3000,Bionic Chip,iPhone 5C
+166,apple,14999.0,4,16,0,256,4.0,1,HD,8,1.2,3000,other,iPhone 5s
+167,apple,91900.0,4,256,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+169,apple,140300.0,4,512,0,256,5.8,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro
+174,apple,74400.0,4,256,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone 7
+175,apple,85400.0,4,256,0,256,5.5,1,HD,12,7.0,3000,other,iPhone 7 Plus
+176,apple,85400.0,4,256,0,256,5.5,1,HD,12,7.0,3000,Bionic Chip,iPhone 7 Plus
+177,apple,34900.0,4,128,0,256,4.7,1,HD,12,7.0,3000,other,iPhone 7
+178,apple,100699.0,4,256,0,256,5.8,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro
+182,apple,49999.0,4,64,0,256,4.7,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s
+184,apple,131900.0,4,256,0,256,6.5,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro Max
+186,apple,64900.0,4,256,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE 3rd Gen
+192,apple,47900.0,4,64,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+194,apple,55999.0,4,128,0,256,4.7,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s
+195,apple,40990.0,4,256,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE
+196,apple,159900.0,4,512,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro Max
+197,apple,129900.0,4,128,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro Max
+198,apple,31500.0,4,32,0,256,4.7,1,HD,12,7.0,3000,other,iPhone 7
+202,apple,59999.0,4,64,0,256,5.5,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s Plus
+203,apple,52900.0,4,128,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+204,apple,150800.0,4,512,0,256,6.5,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro Max
+206,apple,34900.0,4,128,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone 7
+208,apple,42900.0,4,128,0,256,5.488,1,HD,12,7.0,3000,other,iPhone 7 Plus
+211,apple,74400.0,4,256,0,256,4.7,1,HD,12,7.0,3000,other,iPhone 7
+217,apple,139900.0,4,256,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro Max
+225,apple,71999.0,4,256,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 mini
+226,apple,47900.0,4,64,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+229,apple,37900.0,4,32,0,256,5.488,1,HD,12,7.0,3000,other,iPhone 7 Plus
+231,apple,41699.0,4,128,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+235,apple,106699.0,4,512,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro
+236,apple,106600.0,4,64,0,256,5.8,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro
+237,apple,32990.0,4,128,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE
+238,apple,41999.0,4,16,0,256,4.7,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s
+239,apple,101999.0,4,256,0,256,6.5,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro Max
+247,apple,149900.0,4,512,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro
+250,apple,34900.0,4,32,0,256,5.5,1,HD,12,5.0,3000,other,iPhone 6s Plus
+261,apple,84900.0,4,256,0,256,5.5,1,HD,12,7.0,3000,Bionic Chip,iPhone 8 Plus
+266,apple,49900.0,4,64,0,256,5.5,1,HD,12,7.0,3000,Bionic Chip,iPhone 8 Plus
+267,apple,119900.0,4,128,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 Pro
+269,apple,36999.0,4,64,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+272,apple,37900.0,4,32,0,256,5.488,1,HD,12,7.0,3000,other,iPhone 7 Plus
+274,apple,118199.0,4,512,0,256,5.8,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro
+282,apple,95599.0,4,128,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro Max
+283,apple,88199.0,4,256,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro
+284,apple,87099.0,4,64,0,256,5.8,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro
+293,apple,29990.0,4,32,0,256,4.7,1,HD,12,5.0,3000,other,iPhone 6s
+294,apple,36999.0,4,64,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+295,apple,129900.0,4,256,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro
+296,apple,104799.0,4,256,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro Max
+297,apple,157999.0,4,512,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro Max
+299,apple,92000.0,4,128,0,256,5.5,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s Plus
+304,apple,61999.0,4,128,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 13 mini
+305,apple,30780.0,4,32,0,256,4.7,1,HD,8,1.2,3000,other,iPhone 6
+312,apple,56999.0,4,256,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 mini
+313,apple,28990.0,4,64,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE
+314,apple,70000.0,4,128,0,256,5.5,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s Plus
+315,apple,39900.0,4,64,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone 8
+321,apple,55999.0,4,128,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 mini
+325,apple,123299.0,4,512,0,256,6.7,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro Max
+329,apple,77000.0,4,256,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone 8
+331,apple,119900.0,4,128,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro
+336,apple,62000.0,4,16,0,256,4.7,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s
+337,apple,137999.0,4,256,0,256,6.7,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro Max
+340,apple,29990.0,4,32,0,256,4.7,1,HD,12,5.0,3000,other,iPhone 6s
+342,apple,121300.0,4,256,0,256,5.8,1,XDR,12,12.0,3000,Bionic Chip,iPhone 11 Pro
+343,apple,144900.0,4,512,0,256,6.5,1,HD,12,7.0,3000,Bionic Chip,iPhone XS Max
+346,apple,39999.0,4,16,0,256,5.5,1,HD,8,1.2,3000,other,iPhone 6 Plus
+352,apple,85400.0,4,256,0,256,5.5,1,HD,12,7.0,3000,Bionic Chip,iPhone 7 Plus
+363,apple,49999.0,4,16,0,256,5.5,1,HD,12,5.0,3000,Bionic Chip,iPhone 6s Plus
+368,apple,78899.0,4,128,0,256,6.1,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 Pro
+377,apple,56999.0,4,256,0,256,5.4,1,XDR,12,12.0,3000,Bionic Chip,iPhone 12 mini
+378,apple,103900.0,4,256,0,256,5.8,1,HD,12,7.0,3000,Bionic Chip,iPhone XS
+380,apple,36999.0,4,64,0,256,6.102,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+382,apple,52900.0,4,128,0,256,6.1,0,HD,12,7.0,3000,Bionic Chip,iPhone XR
+383,apple,44999.0,4,64,0,256,4.7,1,HD,8,1.2,3000,Bionic Chip,iPhone 6
+385,apple,169900.0,4,1,0,256,6.1,1,XDR,48,12.0,3000,Bionic Chip,iPhone 14 Pro
+390,apple,106900.0,4,256,0,256,5.8,1,HD,12,7.0,3000,Bionic Chip,iPhone X
+393,apple,49999.0,4,16,0,256,5.5,1,HD,12,5.0,3000,other,iPhone 6s Plus
+394,apple,49999.0,4,128,0,256,4.7,1,HD,8,1.2,3000,Bionic Chip,iPhone 6
+397,apple,62500.0,4,64,0,256,4.7,1,HD,8,1.2,3000,Bionic Chip,iPhone 6
+399,apple,48999.0,4,128,0,256,5.5,1,HD,8,1.2,3000,Bionic Chip,iPhone 6 Plus
+401,apple,91900.0,4,64,0,256,5.8,1,HD,12,7.0,3000,Bionic Chip,iPhone X
+407,apple,124900.0,4,256,0,256,6.5,1,HD,12,7.0,3000,Bionic Chip,iPhone XS Max
+410,apple,134900.0,4,512,0,256,5.8,1,HD,12,7.0,3000,Bionic Chip,iPhone XS
+414,apple,36990.0,4,16,0,256,4.7,1,HD,8,1.2,3000,other,iPhone 6
+415,apple,40999.0,4,16,0,256,5.5,1,HD,8,1.2,3000,other,iPhone 6 Plus
+416,apple,71500.0,4,128,0,256,4.7,1,HD,8,1.2,3000,other,iPhone 6
+417,apple,71500.0,4,128,0,256,4.7,1,HD,8,1.2,3000,Bionic Chip,iPhone 6
+418,apple,54900.0,4,256,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone SE
+429,apple,62000.0,4,64,0,256,4.7,1,HD,8,1.2,3000,Bionic Chip,iPhone 6
+432,apple,89900.0,4,64,0,256,5.8,1,HD,12,7.0,3000,Bionic Chip,iPhone XS
+433,apple,52000.0,4,16,0,256,4.7,1,HD,8,1.2,3000,other,iPhone 6
+445,apple,22900.0,4,8,0,256,3.5,0,HD,5,0.3,3000,other,IPhone 4
+448,apple,39900.0,4,64,0,256,4.7,1,HD,12,7.0,3000,Bionic Chip,iPhone 8
+455,apple,37500.0,4,8,0,256,4.0,1,HD,8,1.2,3000,Bionic Chip,iPhone 5C
+457,apple,28130.0,4,32,0,256,4.7,1,HD,8,1.2,3000,Bionic Chip,iPhone 6
+459,apple,13999.0,4,8,0,256,3.5,0,HD,5,0.3,3000,other,IPhone 4
+460,apple,80500.0,4,128,0,256,5.5,1,HD,8,1.2,3000,Bionic Chip,iPhone 6 Plus
+461,apple,71500.0,4,64,0,256,5.5,1,HD,8,1.2,3000,Bionic Chip,iPhone 6 Plus
+462,apple,72000.0,4,16,0,256,5.5,1,HD,12,5.0,3000,other,iPhone 6s Plus
+463,apple,80500.0,4,128,0,256,5.5,1,HD,8,1.2,3000,Bionic Chip,iPhone 6 Plus
+466,google,39999.0,8,128,0,256,6.3,0,HD,50,10.8,4270,other,Pixel 7
+467,google,39999.0,8,128,0,256,6.3,0,HD,50,10.8,4270,other,Pixel 7
+469,google,38999.0,8,128,0,256,6.1,0,HD,64,13.0,4300,other,Pixel 7a
+470,google,58999.0,12,128,0,256,6.7,0,HD,50,10.8,4926,other,Pixel 7 Pro
+471,google,82999.0,8,256,0,256,6.2,0,HD,50,10.5,4575,other,Pixel 8
+472,google,75999.0,8,128,0,256,6.2,0,HD,50,10.5,4575,other,Pixel 8
+480,google,106999.0,12,128,0,256,6.7,0,HD,50,10.5,5050,other,Pixel 8 Pro
+482,google,113999.0,12,256,0,256,6.7,0,HD,50,10.5,5050,other,Pixel 8 Pro
+483,google,22500.0,4,64,0,256,6.3,0,HD,12.2,16.0,3430,Qualcomm Sanpdragon,Pixel 3 XL
+484,google,21500.0,4,64,0,256,5.5,0,HD,12.2,16.0,2915,Qualcomm Sanpdragon,Pixel 3
+485,google,26999.0,6,128,0,256,6.14,0,HD,12.2,8.0,4410,other,Pixel 6a
+487,google,80000.0,4,128,0,256,5.5,0,HD,12.2,8.0,2915,Qualcomm Sanpdragon,Pixel 3
+488,google,17056.0,6,64,0,256,6.0,0,HD,12.2,16.0,3520,other,Pixel 2 XL Black
+489,infinix,6299.0,3,64,1,2048,6.6,0,HD,13,8.0,5000,other,SMART 8 HD
+492,infinix,8299.0,8,128,1,1024,6.6,0,HD,50,5.0,5000,other,HOT 30i
+493,infinix,7499.0,4,64,1,1024,6.6,0,HD,50,5.0,5000,other,HOT 30i
+500,infinix,11499.0,4,128,1,1024,6.78,0,HD,50,8.0,6000,Mediatek,HOT 30 5G
+501,infinix,14999.0,8,256,1,2048,6.78,0,HD,108,16.0,5000,Mediatek,Note 30 5G
+502,infinix,14499.0,4,128,1,2048,6.78,0,HD,108,16.0,5000,Mediatek,Note 30 5G
+506,infinix,12999.0,8,128,1,1024,6.78,0,HD,50,8.0,6000,Mediatek,HOT 30 5G
+511,infinix,7299.0,4,128,1,512,6.6,0,HD,13,5.0,6000,other,SMART 7
+517,infinix,5999.0,2,64,1,1024,6.6,0,HD,8,5.0,5000,other,Smart 7 HD
+518,infinix,5999.0,2,64,1,1024,6.6,0,HD,8,5.0,5000,other,Smart 7 HD
+523,infinix,22999.0,8,256,0,256,6.78,0,HD,108,50.0,5000,Mediatek,Zero 30 5G
+526,infinix,7499.0,4,64,1,256,6.82,0,HD,13Mp,8.0,6000,Mediatek,HOT 20 Play
+528,infinix,23999.0,12,256,0,256,6.78,0,HD,108,50.0,5000,Mediatek,Zero 30 5G
+531,infinix,12999.0,6,128,1,1024,6.6,0,HD,50,8.0,5000,Mediatek,Hot 20 5G
+533,infinix,29999.0,8,256,0,256,6.8,0,HD,200,32.0,4500,Mediatek,Zero Ultra
+534,infinix,17999.0,8,256,1,256,6.78,0,HD,50,16.0,5000,Mediatek,Zero 5G 2023 TURBO
+539,infinix,17999.0,8,128,1,2048,6.7,0,HD,108,60.0,4500,other,Zero 20
+541,infinix,12999.0,8,128,1,512,6.7,0,HD,50,16.0,5000,Mediatek,Note 12 TURBO
+542,infinix,8999.0,4,64,1,256,6.82,0,HD,13,8.0,6000,other,HOT 12 Play
+543,infinix,9499.0,6,64,1,256,6.6,0,HD,50,8.0,5000,other,Hot 12 Pro
+544,infinix,9999.0,4,64,0,256,6.82,0,HD,50,8.0,6000,Mediatek,Hot 12
+548,infinix,16999.0,8,256,1,256,6.95,0,HD,64,16.0,5000,Mediatek,Note 10 Pro
+550,infinix,10999.0,8,128,1,256,6.6,0,HD,50,8.0,5000,other,Hot 12 Pro
+553,infinix,8299.0,3,64,1,512,6.82,0,HD,8,5.0,5000,Mediatek,Smart 6 Plus
+555,infinix,6999.0,2,32,1,512,6.6,0,HD,8,5.0,5000,Mediatek,Smart 6 HD
+556,infinix,15999.0,8,128,1,512,6.95,0,HD,50,16.0,5000,Mediatek,Note 11s Free Fire Edition
+557,infinix,16999.0,8,256,1,2048,6.7,0,HD,108,16.0,5000,Mediatek,Note 12 Pro
+559,infinix,15999.0,6,64,1,2048,6.7,0,HD,50,16.0,5000,Mediatek,Note 12 5G
+560,infinix,11999.0,4,128,1,256,6.78,0,HD,50,8.0,5000,Mediatek,Hot 11S
+561,infinix,18999.0,8,128,1,2048,6.7,0,HD,108,16.0,5000,Mediatek,Note 12 Pro 5G
+562,infinix,12499.0,6,128,1,256,6.95,0,HD,48,16.0,5000,Mediatek,Note 10
+566,infinix,7499.0,2,32,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Smart 5
+568,infinix,10549.0,4,64,1,256,6.6,0,HD,48,8.0,5000,Mediatek,Hot 9 Pro
+569,infinix,9499.0,4,64,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Hot 10 Play
+570,infinix,8299.0,3,32,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Hot 10 Play
+573,infinix,9999.0,4,64,1,1024,6.6,0,HD,50,8.0,5000,Mediatek,HOT 20 5G
+575,infinix,8499.0,4,64,1,512,6.7,0,HD,50,8.0,5000,Mediatek,NOTE 12i
+581,infinix,7490.0,3,64,1,512,6.82,0,HD,8,5.0,5000,Mediatek,Smart 6 Plus
+582,infinix,10999.0,4,64,1,256,6.95,0,HD,48,16.0,5000,Mediatek,Note 10
+594,infinix,8999.0,4,64,0,256,6.52,0,HD,13,8.0,5000,Mediatek,Hot 8
+595,infinix,10999.0,3,32,1,128,5.99,0,HD,12,16.0,4500,other,Note 5
+598,infinix,13999.0,6,64,1,512,6.95,0,HD,50,16.0,5000,Mediatek,Note 11s
+599,infinix,13999.0,6,64,1,512,6.95,0,HD,50,16.0,5000,Mediatek,Note 11s
+600,infinix,7199.0,2,32,1,256,6.52,0,HD,8,8.0,5000,Mediatek,Smart 5A
+603,infinix,7999.0,2,32,1,256,6.21,0,HD,13,8.0,3500,Mediatek,Smart 3 Plus
+604,infinix,7999.0,2,32,1,256,6.21,0,HD,13,8.0,3500,Mediatek,Smart 3 Plus
+608,infinix,13999.0,6,128,1,256,6.78,0,HD,16,8.0,5200,Mediatek,Hot 10
+609,infinix,11999.0,4,64,1,512,6.7,0,HD,50,16.0,5000,Mediatek,Note 12
+610,infinix,8690.0,4,64,1,1024,6.7,0,HD,13,8.0,5000,other,Hot 11 2022
+611,infinix,6748.0,3,32,1,128,5.99,0,HD,12,16.0,4500,other,Note 5
+612,infinix,8090.0,4,64,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Hot 10 Play
+613,infinix,12499.0,4,64,1,512,6.7,0,HD,50,16.0,5000,Mediatek,Note 11
+614,infinix,12999.0,6,128,1,512,6.7,0,HD,50,16.0,5000,Mediatek,Note 12
+615,infinix,9999.0,3,32,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Smart 4 Plus
+618,infinix,9999.0,4,64,1,1024,6.7,0,HD,13,8.0,5000,other,Hot 11 2022
+619,infinix,7499.0,2,64,1,512,6.6,0,HD,8,5.0,5000,Mediatek,Smart 6
+623,infinix,9999.0,4,64,1,256,6.82,0,HD,48,8.0,6000,Mediatek,Hot 10S
+627,infinix,14499.0,6,128,1,512,6.7,0,HD,50,16.0,5000,Mediatek,Note 11
+628,infinix,10999.0,4,64,1,256,6.78,0,HD,50,8.0,5000,Mediatek,Hot 11S
+630,infinix,10989.0,6,128,1,256,6.78,0,HD,16,8.0,5200,Mediatek,Hot 10
+632,infinix,7999.0,3,32,1,128,5.45,0,HD,13,8.0,3050,other,Smart 2
+633,infinix,9449.0,4,64,0,256,6.52,0,HD,13,8.0,5000,Mediatek,Hot 8
+635,infinix,9958.0,4,64,0,256,6.52,0,HD,13,8.0,5000,Mediatek,Hot 8
+636,infinix,19999.0,8,128,1,256,6.78,0,HD,48,16.0,5000,Mediatek,Zero 5G
+637,infinix,9999.0,4,64,1,256,6.6,0,HD,13,8.0,5200,Mediatek,Hot 11
+639,infinix,12999.0,6,64,1,512,6.95,0,HD,50,16.0,5000,Mediatek,Note 11s
+640,infinix,8039.0,4,64,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Hot 10 Play
+641,infinix,15199.0,8,128,1,512,6.95,0,HD,50,16.0,5000,Mediatek,Note 11s Free Fire Edition
+644,infinix,7399.0,3,32,1,128,5.99,0,HD,12,16.0,4500,other,Note 5
+645,infinix,6499.0,2,32,1,256,6.6,0,HD,13,16.0,5000,other,Hot 10 Lite
+646,infinix,10999.0,6,64,1,256,6.82,0,HD,48,8.0,6000,Mediatek,Hot 10S
+647,infinix,8364.0,4,64,1,1024,6.7,0,HD,13,8.0,5000,other,Hot 11 2022
+648,infinix,6499.0,2,32,1,256,6.1,0,HD,8,5.0,5000,Mediatek,Smart HD 2021
+649,infinix,9690.0,6,64,1,256,6.82,0,HD,48,8.0,6000,Mediatek,Hot 10S
+650,infinix,10999.0,4,64,1,256,6.21,0,HD,13,32.0,4000,Mediatek,S4
+651,infinix,8999.0,3,32,1,128,5.7,0,HD,13,8.0,4300,other,Note 4
+652,infinix,11999.0,4,64,1,256,6.6,0,HD,13,8.0,5000,Mediatek,Hot 9
+653,infinix,7055.0,3,32,1,128,5.7,0,HD,13,8.0,4300,other,Note 4
+654,infinix,12498.0,6,128,1,256,6.95,0,HD,48,16.0,5000,Mediatek,Note 10
+655,infinix,7898.0,2,32,1,256,6.21,0,HD,13,8.0,3500,Mediatek,Smart 3 Plus
+659,infinix,17999.0,8,128,1,256,6.78,0,HD,50,16.0,5000,Mediatek,Zero 5G 2023
+660,infinix,9140.0,4,128,1,256,6.78,0,HD,50,8.0,5000,Mediatek,Hot 11S
+661,infinix,24999.0,8,128,1,256,6.78,0,HD,50,16.0,5000,Mediatek,Zero 5G 2023
+665,infinix,7985.0,4,64,1,256,6.82,0,HD,13,8.0,6000,Mediatek,Hot 10 Play
+666,infinix,10999.0,4,64,1,256,6.78,0,HD,50,8.0,5000,Mediatek,Hot 11S
+667,infinix,11999.0,4,64,1,256,6.78,0,HD,16,8.0,5200,Mediatek,Hot 10
+668,infinix,9799.0,6,128,1,256,6.78,0,HD,16,8.0,5200,Mediatek,Hot 10
+670,infinix,11999.0,4,64,1,256,6.53,0,HD,48,16.0,4000,Mediatek,S5 Pro
+672,infinix,6549.0,3,32,1,128,5.45,0,HD,13,8.0,3050,other,Smart 2
+674,infinix,6369.0,2,32,1,256,6.6,0,HD,13,16.0,5000,other,Hot 10 Lite
+675,infinix,10499.0,6,128,1,256,6.78,0,HD,16,8.0,5200,Mediatek,Hot 10
+676,infinix,12999.0,4,64,1,256,6.53,0,HD,48,16.0,4000,Mediatek,S5 Pro
+680,infinix,11990.0,4,64,1,256,6.95,0,HD,48,16.0,5000,Mediatek,Note 7
+681,infinix,11390.0,4,64,1,256,6.95,0,HD,48,16.0,5000,Mediatek,Note 7
+683,infinix,7741.0,2,32,1,256,6.52,0,HD,8,8.0,5000,Mediatek,Smart 5A
+685,infinix,9990.0,4,64,1,256,6.78,0,HD,50,8.0,5000,Mediatek,Hot 11S
+686,infinix,8329.0,4,64,1,256,6.78,0,HD,16,8.0,5200,Mediatek,Hot 10
+688,infinix,10499.0,4,64,1,256,6.95,0,HD,48,16.0,5000,Mediatek,Note 7
+690,infinix,9358.0,6,64,1,256,6.82,0,HD,48,8.0,6000,Mediatek,Hot 10S
+691,infinix,10999.0,4,64,1,256,6.6,0,HD,16,32.0,4000,Mediatek,S5
+692,infinix,9999.0,3,32,1,256,6.21,0,HD,13,32.0,4000,Mediatek,S4
+693,infinix,9999.0,4,64,1,256,6.19,0,HD,13,13.0,4000,Mediatek,Hot 7
+694,infinix,16999.0,4,64,1,128,5.93,0,HD,16,16.0,4000,Mediatek,Note 5 Stylus
+696,infinix,10999.0,3,32,1,128,6.2,0,HD,13,16.0,4000,Qualcomm Sanpdragon,Hot S3X
+697,infinix,6999.0,2,16,1,128,5.45,0,HD,13,8.0,3050,other,Smart 2
+699,infinix,18999.0,8,128,1,256,6.85,0,HD,48,16.0,4500,Mediatek,Zero 8i
+701,infinix,12999.0,4,64,1,128,5.99,0,HD,12,16.0,4500,other,Note 5
+703,infinix,9999.0,4,64,1,256,6.6,0,HD,16,16.0,4000,Mediatek,S5 Lite
+706,infinix,7499.0,3,16,1,128,5.5,0,HD,13,5.0,4000,other,Hot 4 Pro
+710,infinix,9999.0,3,32,1,128,5.65,0,HD,13,20.0,4000,Qualcomm Sanpdragon,Hot S3
+712,infinix,9990.0,6,64,1,128,5.98,0,HD,12,16.0,4350,Mediatek,Zero 5
+713,infinix,7490.0,4,64,1,128,5.99,0,HD,12,16.0,4500,other,Note 5
+714,infinix,7490.0,2,32,0,256,6.82,0,HD,13,8.0,6000,Mediatek,Smart 4
+717,motorola,9999.0,8,128,0,256,6.5,0,HD,50,16.0,5000,Qualcomm Sanpdragon,G32
+718,motorola,6499.0,4,64,1,1024,6.5,0,HD,13,5.0,5000,other,e13
+719,motorola,24999.0,12,256,0,256,6.55,0,HD,50,32.0,5000,Mediatek,Edge 40 Neo
+720,motorola,22999.0,8,128,0,256,6.55,0,HD,50,32.0,5000,Mediatek,Edge 40 Neo
+721,motorola,13999.0,8,128,1,1024,6.5,0,HD,50,16.0,6000,Mediatek,g54 5G
+723,motorola,15999.0,12,256,1,1024,6.5,0,HD,50,16.0,6000,Mediatek,g54 5G
+725,motorola,18999.0,12,256,0,256,6.55,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g84 5G
+727,motorola,5999.0,4,64,1,1024,6.5,0,HD,48,8.0,5000,other,e40
+729,motorola,8499.0,4,128,1,1024,6.5,0,HD,50,8.0,5000,other,g14
+733,motorola,7499.0,8,128,1,1024,6.5,0,HD,13,5.0,5000,other,e13
+736,motorola,26499.0,8,256,0,256,6.5,0,HD,50,32.0,4400,Mediatek,Edge 40
+740,motorola,12999.0,8,128,1,1024,6.5,0,HD,50,16.0,5000,Mediatek,g73 5G
+742,motorola,26499.0,8,256,0,256,6.5,0,HD,50,32.0,4400,Mediatek,Edge 40
+745,motorola,7999.0,4,64,1,1024,6.5,0,HD,50,8.0,5000,Mediatek,e32
+749,motorola,5999.0,2,64,1,1024,6.5,0,HD,13,5.0,5000,other,e13
+754,motorola,13999.0,6,128,0,256,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g52
+755,motorola,34999.0,8,128,0,256,6.55,0,HD,50,32.0,4400,Qualcomm Sanpdragon,Edge 30 Fusion
+762,motorola,11999.0,4,64,1,1024,6.4,0,HD,50,13.0,5000,Mediatek,g31
+765,motorola,13989.0,6,128,1,1024,6.4,0,HD,50,13.0,5000,Mediatek,g31
+766,motorola,10999.0,4,64,0,256,6.5,0,HD,50,16.0,5000,Qualcomm Sanpdragon,G32
+767,motorola,22999.0,8,128,0,256,6.55,0,HD,50,32.0,4020,Qualcomm Sanpdragon,Edge 30
+769,motorola,16999.0,6,128,1,1024,6.55,0,HD,108,16.0,5000,Mediatek,g72
+771,motorola,14999.0,6,128,0,256,6.78,0,HD,108,32.0,6000,Qualcomm Sanpdragon,G60
+774,motorola,10999.0,4,64,1,1024,6.5,0,HD,50,16.0,5000,Mediatek,g22
+779,motorola,8999.0,4,64,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,E7 Power
+780,motorola,24999.0,6,128,0,256,6.55,0,HD,50,32.0,4020,Qualcomm Sanpdragon,edge 30
+781,motorola,34999.0,8,128,0,256,6.7,0,HD,108,32.0,4000,Qualcomm Sanpdragon,Edge 20 5G
+783,motorola,17999.0,4,64,0,256,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g52
+785,motorola,11999.0,4,64,1,512,6.78,0,HD,64,16.0,6000,Qualcomm Sanpdragon,G9 Power
+787,motorola,8999.0,4,128,1,1024,6.5,0,HD,50,8.0,5000,Mediatek,g13
+788,motorola,26499.0,8,256,0,256,6.5,0,HD,50,32.0,4400,Mediatek,Edge 40
+790,motorola,11990.0,4,64,1,256,6.47,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g42
+791,moto,16999.0,6,128,0,256,6.4,0,HD,50,16.0,5000,Qualcomm Sanpdragon,G71 5G
+792,moto,9999.0,3,32,1,128,5.5,0,HD,13,5.0,5000,Mediatek,E4 Plus
+793,motorola,8750.0,4,64,1,1024,6.5,0,HD,16,8.0,5000,Mediatek,e22s
+794,motorola,18999.0,6,128,0,256,6.67,0,HD,108,32.0,5000,Mediatek,Edge 20 Fusion 5G
+796,motorola,20999.0,8,128,0,256,6.693,0,HD,108,32.0,5000,Mediatek,Edge 20 Fusion 5G
+798,moto,6999.0,2,16,1,32,5.0,0,HD,8,2.0,4000,other,C Plus
+799,motorola,14999.0,4,64,1,1024,6.8,0,HD,50,13.0,5000,Qualcomm Sanpdragon,G51 5G
+800,motorola,149999.0,6,128,0,256,6.2,0,HD,16,5.0,2510,other,Razr
+801,razr,65160.0,8,256,0,256,6.9,0,HD,64,16.0,4200,other,40
+802,a,1388.0,1,100,1,32,1.8,0,HD,0.1,16.0,800,other,10e
+803,razar,65160.0,8,256,0,256,6.9,0,HD,64,16.0,4200,other,40
+804,motorola,12999.0,6,128,1,1024,6.4,0,HD,50,13.0,5000,Mediatek,g31
+807,motorola,10999.0,6,128,0,256,6.55,0,HD,50,16.0,5000,Qualcomm Sanpdragon,G62 5G
+808,motorola,11999.0,8,128,0,256,16.51,0,HD,50,16.0,5000,Qualcomm Sanpdragon,G62 5G
+812,motorola,14999.0,8,128,1,1024,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g82 5G
+819,motorola,9499.0,4,64,1,1024,6.5,0,HD,50,8.0,5000,Mediatek,g13
+820,motorola,13999.0,6,128,1,1024,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g82 5G
+821,motorola,34999.0,8,128,0,256,6.67,0,HD,200,60.0,4610,Qualcomm Sanpdragon,Edge 30 Ultra
+822,motorola,10990.0,4,64,0,256,6.47,0,HD,50,16.0,5000,Qualcomm Sanpdragon,G42
+823,moto,17499.0,2,16,1,128,5.5,0,HD,21,5.0,3630,Qualcomm Sanpdragon,X Play
+827,motorola,39999.0,12,256,0,256,6.67,0,HD,200,60.0,4610,Qualcomm Sanpdragon,Edge 30 Ultra
+828,moto,5999.0,2,16,1,32,5.0,0,HD,8,2.0,4000,other,C Plus
+830,moto,8999.0,3,32,1,128,5.5,0,HD,13,5.0,5000,Mediatek,E4 Plus
+831,moto,6499.0,2,16,1,32,5.0,0,HD,8,2.0,4000,other,C Plus
+833,motorola,9999.0,4,64,0,256,6.402,0,HD,50,16.0,5000,Qualcomm Sanpdragon,g42
+834,motorola,15999.0,6,128,0,256,6.78,0,HD,108,32.0,6000,Qualcomm Sanpdragon,G60
+835,motorola,6990.0,3,32,1,1024,6.5,0,HD,16,8.0,5000,Mediatek,e32s
+836,motorola,6990.0,3,32,1,1024,6.5,0,HD,16,8.0,5000,Mediatek,e32s
+838,motorola,9999.0,4,64,0,256,6.51,0,HD,48,8.0,6000,Qualcomm Sanpdragon,G10 Power
+839,motorola,10999.0,4,64,0,256,6.78,0,HD,64,16.0,6000,Qualcomm Sanpdragon,G40 Fusion
+840,moto,24999.0,6,128,1,1024,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,G 5G
+841,motorola,12999.0,6,128,0,256,6.78,0,HD,64,16.0,6000,Qualcomm Sanpdragon,G40 Fusion
+844,moto,15999.0,4,64,1,512,6.3,0,HD,48,25.0,4000,Qualcomm Sanpdragon,G8 Plus
+845,motorola,34999.0,8,128,0,256,6.417,0,HD,50,60.0,4800,Qualcomm Sanpdragon,Edge 30 Pro
+849,motorola,16999.0,4,128,1,512,6.3,0,HD,12,12.0,3500,Exynos,One Action
+850,motorola,20999.0,8,128,0,256,6.67,0,HD,108,32.0,5000,Mediatek,Edge 20 Fusion 5G
+855,motorola,9998.0,4,64,1,256,6.5,0,HD,16,8.0,5000,Mediatek,G8 Power Lite
+858,motorola,9498.0,4,64,1,512,6.5,0,HD,48,8.0,5000,Qualcomm Sanpdragon,E7 Plus
+861,motorola,27999.0,8,128,0,256,6.7,0,HD,108,32.0,4000,Qualcomm Sanpdragon,Edge 20 5G
+862,motorola,16999.0,6,128,1,1024,6.5,0,HD,64,16.0,5000,Qualcomm Sanpdragon,One Fusion+
+863,motorola,6999.0,2,32,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,E7 Power
+865,motorola,8990.0,4,64,1,1024,6.5,0,HD,16,8.0,5000,Mediatek,e22s
+866,motorola,29999.0,8,128,0,256,6.7,0,HD,108,32.0,4500,Qualcomm Sanpdragon,Edge 20 Pro 5G
+868,moto,7499.0,4,64,1,512,6.1,0,HD,13,8.0,3000,Mediatek,E6s
+869,motorola,11999.0,4,64,1,512,6.2,0,HD,13,8.0,4000,Mediatek,One Macro
+870,motorola,10999.0,4,64,1,512,6.2,0,HD,13,8.0,4000,Mediatek,One Macro
+871,motorola,10999.0,4,64,0,256,6.51,0,HD,64,13.0,5000,Qualcomm Sanpdragon,G30
+872,moto,15999.0,4,64,1,256,5.7,0,HD,12,16.0,3000,other,G6
+874,motorola,9099.0,4,64,1,1024,6.5,0,HD,16,8.0,5000,Mediatek,e32s
+875,moto,21999.0,3,32,1,2048,5.2,0,HD,12,16.0,3000,Qualcomm Sanpdragon,X4
+877,motorola,11249.0,4,64,1,512,6.5,0,HD,48,8.0,5000,Qualcomm Sanpdragon,G9
+878,motorola,7990.0,4,64,1,1024,6.5,0,HD,16,8.0,5000,Mediatek,e32s
+880,moto,15622.0,2,16,0,256,4.7,0,HD,10,2.0,2200,Qualcomm Sanpdragon,X
+882,a70,2099.0,4,4,0,256,2.4,0,HD,0.3,16.0,1750,other,
+883,motorola,13990.0,4,64,1,256,6.2,0,HD,16,12.0,5000,Qualcomm Sanpdragon,One Power
+884,moto,10999.0,3,32,1,128,6.0,0,HD,12,5.0,5000,Qualcomm Sanpdragon,E5 Plus
+885,moto,14799.0,4,64,1,2048,5.2,0,HD,12,16.0,3000,Qualcomm Sanpdragon,X4
+886,moto,23999.0,2,16,0,256,5.2,0,HD,13,2.0,2300,Qualcomm Sanpdragon,X
+887,moto,16999.0,4,32,1,128,5.2,0,HD,12,5.0,3000,Qualcomm Sanpdragon,G5 Plus
+890,oppo,8499.0,3,64,1,2048,6.56,0,HD,8,5.0,5000,Mediatek,A17k
+891,oppo,32999.0,8,256,0,256,6.7,0,HD,64,32.0,5000,Mediatek,Reno10 5G
+894,oppo,37999.0,12,256,0,256,6.7,0,HD,50,32.0,4600,Qualcomm Sanpdragon,Reno10 Pro 5G
+895,oppo,9999.0,4,64,1,2048,6.56,0,HD,50,5.0,5000,Mediatek,A17
+897,oppo,8890.0,3,64,1,2048,6.56,0,HD,8,5.0,5000,Mediatek,A17k
+898,oppo,18999.0,8,128,0,256,6.56,0,HD,50,8.0,5000,other,A78 5G
+900,oppo,12999.0,6,128,1,1024,6.72,0,HD,50,8.0,5000,Mediatek,A58
+901,oppo,12999.0,6,128,1,1024,6.72,0,HD,50,8.0,5000,Mediatek,A58
+902,oppo,22999.0,8,256,1,1024,6.72,0,HD,64,32.0,5000,Qualcomm Sanpdragon,F23 5G
+904,oppo,11499.0,4,128,0,256,6.56,0,HD,8,5.0,5000,Mediatek,A18
+907,oppo,9999.0,4,64,0,256,6.56,0,HD,8,5.0,5000,Mediatek,A18
+909,oppo,11999.0,4,128,1,1024,6.56,0,HD,50,5.0,5000,Mediatek,A38
+910,oppo,15499.0,8,128,0,256,6.43,0,HD,50,8.0,5000,Qualcomm Sanpdragon,A78
+913,oppo,54999.0,12,256,0,256,6.74,0,HD,50,32.0,4700,Qualcomm Sanpdragon,Reno10 Pro+ 5G
+915,oppo,11480.0,4,64,1,2048,6.56,0,HD,50,5.0,5000,Mediatek,A17
+916,oppo,11990.0,4,64,1,1024,6.56,0,HD,50,8.0,5000,Mediatek,A77 4GB
+917,oppo,13999.0,4,128,1,1024,6.56,0,HD,50,8.0,5000,Mediatek,A77
+918,oppo,19990.0,8,128,1,1024,6.72,0,HD,Rear,8.0,5000,Mediatek,A79 5G
+920,oppo,94999.0,12,256,0,256,6.8,0,HD,50,32.0,4300,Mediatek,Find N3 Flip
+921,oppo,17975.0,8,128,0,256,6.43,0,HD,64,32.0,4500,other,F21 Pro
+922,oppo,12999.0,4,64,1,1024,6.56,0,HD,50,8.0,5000,Mediatek,A77
+923,oppo,16990.0,8,128,0,256,6.59,0,HD,50,16.0,5000,Qualcomm Sanpdragon,A96
+924,oppo,21890.0,8,128,0,256,6.43,0,HD,64,32.0,4500,Qualcomm Sanpdragon,F21s Pro
+926,oppo,8850.0,3,32,0,256,6.52,0,HD,13,16.0,4230,other,A15
+927,oppo,11898.0,4,64,1,1024,6.56,0,HD,13,8.0,5000,Mediatek,A57
+928,oppo,29999.0,8,128,0,256,6.43,0,HD,50,32.0,4500,Mediatek,Reno8 5G
+929,oppo,29999.0,8,128,1,1024,6.7,0,HD,108,32.0,4800,Qualcomm Sanpdragon,Reno8T 5G
+930,oppo,21999.0,8,128,0,256,6.43,0,HD,64,32.0,4500,Qualcomm Sanpdragon,F21s Pro
+931,oppo,12599.0,4,64,1,1024,6.56,0,HD,13,8.0,5000,Mediatek,A57
+933,oppo,15291.0,6,128,1,256,6.5,0,HD,13,16.0,5000,Qualcomm Sanpdragon,A53
+934,oppo,13990.0,4,64,1,256,6.5,0,HD,13,16.0,5000,Qualcomm Sanpdragon,A53
+935,oppo,13491.0,4,64,1,256,6.5,0,HD,13,16.0,5000,Qualcomm Sanpdragon,A53
+936,oppo,10890.0,3,32,1,256,6.52,0,HD,13,5.0,4230,Mediatek,A15
+937,oppo,19990.0,6,128,1,256,6.43,0,HD,48,16.0,5000,Qualcomm Sanpdragon,F19s
+938,oppo,10987.0,4,64,1,1024,6.56,0,HD,13,8.0,5000,Mediatek,A57
+942,oppo,8299.0,3,64,1,1024,6.56,0,HD,8,5.0,5000,Mediatek,A17K
+943,oppo,14999.0,4,64,1,256,6.51,0,HD,50,16.0,5000,Mediatek,A55
+944,oppo,17880.0,8,128,1,1024,6.43,0,HD,64,32.0,4500,other,F21SPRO
+945,oppo,14990.0,4,128,1,256,6.51,0,HD,13,16.0,5000,Mediatek,A54
+946,oppo,9999.0,3,32,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16E
+947,oppo,89999.0,8,256,0,256,6.8,0,HD,50,32.0,4300,Mediatek,Find N2 Flip
+948,oppo,8189.0,3,32,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16E
+950,oppo,8870.0,3,32,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16E
+951,oppo,8699.0,3,32,1,256,6.52,0,HD,13,5.0,4230,Mediatek,A15
+952,oppo,12999.0,6,128,1,256,6.5,0,HD,13,16.0,5000,Qualcomm Sanpdragon,A53
+953,oppo,11990.0,4,64,1,256,6.5,0,HD,13,16.0,5000,Qualcomm Sanpdragon,A53
+954,oppo,18990.0,8,256,1,256,6.43,0,HD,48,16.0,4310,Mediatek,F19 Pro
+956,oppo,15049.0,4,128,1,256,6.5,0,HD,12,16.0,5000,Qualcomm Sanpdragon,A52
+957,oppo,17990.0,8,128,1,256,6.43,0,HD,48,16.0,4310,Mediatek,F19 Pro
+958,oppo,12299.0,4,64,0,256,6.52,0,HD,13,8.0,5000,Mediatek,A16
+959,oppo,27999.0,8,128,0,256,6.43,0,HD,64,16.0,4500,other,F21 Pro
+960,oppo,16999.0,6,128,1,1024,6.56,0,HD,13,8.0,5000,Mediatek,A59 5G
+962,oppo,13990.0,4,128,1,256,6.51,0,HD,50,16.0,5000,Mediatek,A55
+964,oppo,12977.0,4,64,1,256,6.51,0,HD,50,16.0,5000,Mediatek,A55
+965,oppo,12591.0,4,64,1,256,6.51,0,HD,13,16.0,5000,Mediatek,A54
+966,oppo,13890.0,4,64,1,256,6.51,0,HD,13,16.0,5000,Mediatek,A54
+967,oppo,10490.0,3,32,1,256,6.5,0,HD,13,8.0,5000,Qualcomm Sanpdragon,A33
+968,oppo,14999.0,4,128,1,1024,6.56,0,HD,13,8.0,5000,Mediatek,A59 5G
+970,oppo,17980.0,4,128,1,256,6.5,0,HD,12,16.0,5000,Qualcomm Sanpdragon,A52
+971,oppo,25999.0,8,128,1,1024,6.56,0,HD,48,8.0,5000,Mediatek,K10 5G
+972,oppo,10990.0,4,64,1,256,6.22,0,HD,13,5.0,4230,Mediatek,A12
+973,oppo,9990.0,3,32,1,256,6.22,0,HD,13,5.0,4230,Mediatek,A12
+974,oppo,31999.0,8,128,0,256,6.55,0,HD,64,32.0,4350,Mediatek,Reno5 Pro 5G
+975,oppo,17999.0,8,128,1,1024,6.56,0,HD,48,8.0,5000,Mediatek,K10 5G
+976,oppo,11490.0,4,64,1,256,6.5,0,HD,12,8.0,4230,Mediatek,A31
+977,oppo,12799.0,6,128,1,256,6.5,0,HD,12,8.0,4230,Mediatek,A31
+978,oppo,12149.0,6,128,1,256,6.5,0,HD,12,8.0,4230,Mediatek,A31
+979,oppo,13990.0,6,128,1,256,6.5,0,HD,13,16.0,5000,Qualcomm Sanpdragon,A53
+981,oppo,20999.0,8,128,0,256,6.43,0,HD,16,16.0,4500,other,F21 Pro 5G
+982,oppo,10990.0,2,32,1,256,6.52,0,HD,13,5.0,4230,Mediatek,A15
+984,oppo,13899.0,4,128,1,256,6.51,0,HD,50,16.0,5000,Mediatek,A55
+985,oppo,16490.0,6,128,1,1024,6.56,0,HD,13,8.0,5000,Qualcomm Sanpdragon,A76
+986,oppo,20990.0,8,128,1,256,6.5,0,HD,12,16.0,5000,Qualcomm Sanpdragon,A52
+988,oppo,15990.0,4,64,0,256,6.5,0,HD,12,8.0,5000,Qualcomm Sanpdragon,A5 2020
+990,oppo,18990.0,8,256,0,256,6.43,0,HD,48,16.0,4310,Mediatek,F19 Pro
+992,oppo,9999.0,4,64,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16E
+993,oppo,29999.0,8,128,1,256,6.5,0,HD,48,32.0,4000,Qualcomm Sanpdragon,Reno4 Pro
+994,oppo,9790.0,2,32,0,256,6.52,0,HD,13,16.0,4230,other,A15
+996,oppo,34990.0,8,128,1,256,6.5,0,HD,48,32.0,4000,Qualcomm Sanpdragon,Reno4 Pro
+997,oppo,8999.0,3,32,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16k
+998,oppo,45999.0,12,256,0,256,6.7,0,HD,50,32.0,4500,Mediatek,Reno8 Pro 5G - House of The Dragon
+999,oppo,16970.0,6,128,1,256,6.5,0,HD,12,16.0,5000,Qualcomm Sanpdragon,A52
+1000,oppo,16980.0,6,128,1,256,6.5,0,HD,12,16.0,5000,Qualcomm Sanpdragon,A52
+1001,oppo,9999.0,4,64,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16k
+1002,oppo,34000.0,8,256,1,256,6.4,0,HD,64,44.0,4025,Mediatek,Reno3 Pro
+1003,oppo,9490.0,3,32,1,1024,6.52,0,HD,13,5.0,4230,Mediatek,A16k
+1004,oppo,31999.0,12,256,0,256,6.55,0,HD,64,16.0,4500,other,Reno6 pro 5G
+1005,oppo,20980.0,4,128,1,256,6.4,0,HD,48,16.0,4000,Mediatek,F15
+1006,oppo,17985.0,8,128,1,256,6.43,0,HD,48,16.0,4310,Mediatek,F19 Pro+ 5G
+1007,oppo,11850.0,4,64,0,256,6.52,0,HD,13,8.0,5000,Mediatek,A16
+1008,oppo,25970.0,8,256,1,256,6.4,0,HD,64,44.0,4025,Mediatek,Reno3 Pro
+1009,oppo,25800.0,8,256,1,256,6.4,0,HD,64,44.0,4025,Mediatek,Reno3 Pro
+1010,oppo,32490.0,8,128,0,256,6.55,0,HD,64,32.0,4350,Mediatek,Reno5 Pro 5G
+1011,oppo,20990.0,4,128,1,256,6.4,0,HD,48,16.0,4000,Mediatek,F15
+1012,oppo,36499.0,12,256,0,256,6.7,0,HD,50,32.0,4500,Mediatek,Reno8 Pro 5G
+1014,oppo,9981.0,2,32,1,256,6.1,0,HD,8,5.0,4000,Mediatek,A1K
+1016,oppo,8980.0,3,32,1,256,6.22,0,HD,13,5.0,4230,Mediatek,A12
+1022,oppo,15490.0,6,128,1,256,6.51,0,HD,13,16.0,5000,Mediatek,A54
+1025,oppo,8900.0,3,32,1,256,6.22,0,HD,13,5.0,4230,Mediatek,A12
+1026,oppo,28999.0,8,256,1,1024,6.43,0,HD,64,32.0,4500,Mediatek,Reno7 5G
+1027,oppo,16999.0,8,128,1,1024,6.56,0,HD,50,8.0,5000,Qualcomm Sanpdragon,A77s
+1028,oppo,9990.0,2,16,1,256,6.2,0,HD,13,8.0,4230,Qualcomm Sanpdragon,A3s
+1029,oppo,14990.0,4,128,1,1024,6.56,0,HD,13,8.0,5000,Mediatek,A59 5G
+1031,oppo,37988.0,12,256,0,256,6.5,0,HD,50,32.0,4500,Mediatek,Reno7 Pro 5G
+1032,oppo,29990.0,8,128,0,256,6.43,0,HD,64,32.0,4300,Mediatek,Reno6 5G
+1033,oppo,15990.0,6,128,1,1024,6.52,0,HD,13,8.0,5000,Mediatek,A53s 5G
+1034,oppo,17990.0,3,32,1,256,6.0,0,HD,13,16.0,3200,other,F5 Youth
+1035,oppo,19990.0,6,256,0,256,6.5,0,HD,48,16.0,4000,Mediatek,Reno2 F
+1036,oppo,17990.0,8,128,1,1024,6.52,0,HD,13,8.0,5000,Mediatek,A53s 5G
+1039,oppo,15990.0,4,64,1,256,6.2,0,HD,13,8.0,4230,Mediatek,A5s
+1041,oppo,39990.0,12,256,0,256,6.55,0,HD,64,32.0,4500,Mediatek,Reno6 Pro 5G
+1042,oppo,12990.0,2,32,1,256,6.2,0,HD,13,8.0,4230,Mediatek,A5s
+1046,oppo,21990.0,4,64,1,256,6.3,0,HD,16,16.0,3500,Mediatek,F9
+1047,oppo,19990.0,8,128,1,256,6.43,0,HD,48,16.0,4015,Mediatek,F17 Pro
+1048,oppo,13999.0,6,64,1,256,6.41,0,HD,16,25.0,3600,Qualcomm Sanpdragon,K1
+1049,oppo,13990.0,6,64,1,256,6.41,0,HD,16,25.0,3600,Qualcomm Sanpdragon,K1
+1050,oppo,11499.0,6,64,1,256,6.0,0,HD,16,20.0,3200,other,F5
+1051,oppo,11200.0,4,64,0,256,6.52,0,HD,13,16.0,4230,other,A15S
+1052,oppo,11999.0,4,64,0,256,6.52,0,HD,13,16.0,4230,other,A15s
+1053,oppo,11309.0,4,64,0,256,6.52,0,HD,13,16.0,4230,other,A15S
+1054,oppo,10432.0,4,128,0,256,6.52,0,HD,13,16.0,4230,other,A15s
+1055,oppo,18990.0,4,64,1,256,6.2,0,HD,13,16.0,4230,Qualcomm Sanpdragon,A7
+1056,oppo,24990.0,6,64,1,256,6.0,0,HD,16,20.0,3200,other,F5
+1057,oppo,16990.0,3,64,1,256,6.2,0,HD,13,16.0,4230,Qualcomm Sanpdragon,A7
+1058,oppo,17999.0,8,128,0,256,6.43,0,HD,64,16.0,4500,other,F21PRO
+1059,oppo,16350.0,6,128,0,256,6.49,0,HD,48,8.0,5000,other,A74 5G BLACK
+1060,oppo,24990.0,6,128,1,256,6.5,0,HD,48,16.0,4000,Mediatek,F11 Pro
+1061,oppo,41990.0,12,256,0,256,6.55,0,HD,64,32.0,4500,Mediatek,Reno6 Pro 5G
+1062,oppo,28990.0,8,128,0,256,6.5,0,HD,48,16.0,4000,other,Reno2 F
+1064,oppo,18049.0,6,256,0,256,6.5,0,HD,48,16.0,4000,Mediatek,Reno2 F
+1065,oppo,12999.0,4,64,1,256,6.2,0,HD,13,8.0,4230,Mediatek,A5s
+1067,oppo,13990.0,3,32,1,256,6.2,0,HD,13,8.0,4230,other,A5s
+1069,oppo,14790.0,3,32,1,256,6.0,0,HD,13,16.0,3200,other,F5 Youth
+1070,oppo,16990.0,4,128,1,256,6.53,0,HD,16,16.0,4020,other,A9
+1071,oppo,14990.0,3,64,0,256,6.5,0,HD,12,8.0,5000,Qualcomm Sanpdragon,A5 2020
+1072,oppo,15490.0,6,128,1,256,6.43,0,HD,48,16.0,5000,Qualcomm Sanpdragon,F19
+1076,oppo,19990.0,6,128,1,256,6.43,0,HD,48,16.0,5000,Qualcomm Sanpdragon,F19
+1077,oppo,20990.0,4,64,1,128,5.5,0,HD,13,16.0,3200,other,F3 Deepika Padukone Limited Edition
+1078,oppo,18300.0,3,32,1,128,5.5,0,HD,13,16.0,3075,other,F1S
+1079,oppo,18990.0,4,64,1,128,5.5,0,HD,13,16.0,3075,other,F1S
+1080,oppo,22990.0,4,64,1,256,6.23,0,HD,16,25.0,3400,other,Hardik Pandya Limited Editon
+1082,oppo,10990.0,3,16,1,256,5.2,0,HD,13,5.0,3000,Qualcomm Sanpdragon,A71k
+1083,oppo,22990.0,8,128,0,256,6.44,0,HD,16,16.0,4015,Qualcomm Sanpdragon,F17
+1084,oppo,41990.0,6,128,1,256,6.6,0,HD,48,16.0,4065,Qualcomm Sanpdragon,Reno 10x Zoom
+1088,oppo,20990.0,4,64,1,128,5.5,0,HD,13,16.0,3200,other,F3
+1091,oppo,21990.0,8,128,1,256,6.5,0,HD,48,16.0,5000,Qualcomm Sanpdragon,A9 2020
+1093,oppo,18990.0,4,128,1,256,6.52,0,HD,48,16.0,5000,Qualcomm Sanpdragon,A9 2020
+1094,oppo,18990.0,4,128,1,256,6.5,0,HD,48,16.0,5000,Qualcomm Sanpdragon,A9 2020
+1096,oppo,15499.0,4,64,1,256,6.56,0,HD,50,16.0,5000,Mediatek,A77
+1097,oppo,13490.0,3,32,1,256,5.7,0,HD,13,8.0,3180,other,A83
+1099,oppo,15999.0,4,128,1,256,6.53,0,HD,48,16.0,4020,other,F11
+1100,oppo,12990.0,4,64,1,256,6.2,0,HD,13,8.0,4230,Qualcomm Sanpdragon,A3s
+1101,oppo,24990.0,1,16,0,256,5.0,0,HD,8,5.0,2410,other,R1 R829
+1102,oppo,21452.0,1,16,0,256,5.0,0,HD,8,5.0,2410,other,R1 R829
+1103,oppo,9990.0,2,16,1,128,5.0,0,HD,8,5.0,2630,Qualcomm Sanpdragon,A37f
+1104,oppo,16990.0,4,64,0,256,5.7,0,HD,13,8.0,3180,other,A83
+1105,oppo,8990.0,2,32,1,256,6.22,0,HD,13,5.0,4230,Mediatek,A11K
+1106,oppo,17490.0,8,128,1,256,6.52,0,HD,48,16.0,5000,Qualcomm Sanpdragon,A9 2020
+1107,oppo,9999.0,3,16,1,256,5.2,0,HD,13,5.0,3000,other,A71
+1108,oppo,25999.0,8,128,0,256,6.43,0,HD,50,32.0,4500,Mediatek,Reno8 5G
+1109,oppo,13990.0,4,64,1,256,6.51,0,HD,13,16.0,5000,Mediatek,A54
+1110,oppo,12190.0,4,64,0,256,6.52,0,HD,13,8.0,5000,Mediatek,A16
+1112,poco,6499.0,4,64,1,1024,6.71,0,HD,50,5.0,5000,Mediatek,C55
+1113,poco,5499.0,4,64,1,1024,6.52,0,HD,8,5.0,5000,Mediatek,C51 - Locked with Airtel Prepaid
+1114,poco,5999.0,4,64,1,1024,6.52,0,HD,8,5.0,5000,Mediatek,C51
+1116,poco,11999.0,6,128,1,1024,6.79,0,HD,50,8.0,5000,Qualcomm Sanpdragon,M6 Pro 5G
+1117,poco,7499.0,6,128,1,1024,6.71,0,HD,50,5.0,5000,Mediatek,C55
+1119,poco,10999.0,4,128,1,1024,6.79,0,HD,50,8.0,5000,Qualcomm Sanpdragon,M6 Pro 5G
+1123,poco,6999.0,6,128,1,1024,6.52,0,HD,8,5.0,5000,Mediatek,C51
+1126,poco,13499.0,8,256,1,1024,6.79,0,HD,50,8.0,5000,Qualcomm Sanpdragon,M6 Pro 5G
+1129,poco,13999.0,8,256,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,X5 5G
+1131,poco,8499.0,4,128,1,1024,6.74,0,HD,50,8.0,5000,Mediatek,C65
+1133,poco,16999.0,6,128,0,256,6.67,0,HD,108,16.0,5000,Qualcomm Sanpdragon,X5 Pro 5G
+1134,poco,11999.0,6,128,1,512,6.58,0,HD,50,8.0,5000,Mediatek,M4 5G
+1135,poco,9499.0,6,128,1,1024,6.74,0,HD,50,8.0,5000,Mediatek,C65
+1137,poco,8999.0,6,128,1,512,6.58,0,HD,50,8.0,5000,Mediatek,M5
+1139,poco,12999.0,6,128,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,X5 5G
+1140,poco,10999.0,8,256,1,1024,6.74,0,HD,50,8.0,5000,Mediatek,C65
+1145,poco,7999.0,4,64,1,512,6.58,0,HD,50,8.0,5000,Mediatek,M5
+1146,poco,13999.0,8,128,1,1024,6.43,0,HD,64,16.0,5000,Mediatek,M4 Pro
+1147,poco,26999.0,8,256,0,256,6.67,0,HD,64,16.0,5000,Qualcomm Sanpdragon,F5 5G
+1149,poco,22999.0,8,256,0,256,6.67,0,HD,108,16.0,5000,Qualcomm Sanpdragon,X5 Pro 5G
+1151,poco,30999.0,12,256,0,256,6.67,0,HD,64,16.0,5000,Qualcomm Sanpdragon,F5 5G
+1155,poco,18999.0,6,128,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,X5 5G
+1157,poco,20999.0,8,256,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,X5 5G
+1159,poco,14999.0,6,64,1,1024,6.43,0,HD,64,16.0,5000,Mediatek,M4 Pro
+1160,poco,12580.0,4,64,1,1024,6.5,0,HD,48,8.0,5000,Mediatek,M3 Pro 5G
+1161,poco,10999.0,6,64,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1162,poco,12999.0,6,64,1,512,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,M3
+1164,poco,10999.0,4,64,1,1024,6.79,0,HD,50,8.0,5000,Qualcomm Sanpdragon,M6 Pro 5G
+1165,poco,6599.0,3,32,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C3
+1166,poco,10480.0,6,64,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1167,poco,7299.0,3,32,1,512,6.52,0,HD,8,5.0,5000,Mediatek,C50
+1168,poco,21999.0,8,128,1,1024,6.67,0,HD,64,16.0,5000,Qualcomm Sanpdragon,X4 Pro 5G
+1170,poco,23999.0,12,256,0,256,6.67,0,HD,64,20.0,4500,Qualcomm Sanpdragon,F4 5G
+1171,poco,14999.0,4,64,1,1024,6.6,0,HD,50,16.0,5000,Mediatek,M4 Pro 5G
+1173,poco,10480.0,4,64,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1174,poco,12999.0,4,64,1,512,6.58,0,HD,50,8.0,5000,Mediatek,M4 5G
+1175,poco,9499.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C31
+1177,poco,18999.0,6,64,1,1024,6.67,0,HD,64,16.0,5000,Qualcomm Sanpdragon,X4 Pro 5G
+1178,poco,6499.0,2,32,1,512,6.52,0,HD,8,5.0,5000,Mediatek,C50
+1179,poco,9499.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C31
+1182,poco,16499.0,6,128,1,1024,6.43,0,HD,64,16.0,5000,Mediatek,M4 Pro
+1183,poco,9990.0,6,64,1,512,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,M3
+1185,poco,8499.0,3,32,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C31
+1186,poco,17999.0,6,128,1,1024,6.5,0,HD,48,8.0,5000,Mediatek,M3 Pro 5G
+1192,poco,9999.0,4,64,1,512,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,M3
+1193,poco,11580.0,4,64,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1196,poco,10799.0,6,64,1,512,6.53,0,HD,13,8.0,5000,Mediatek,M2
+1197,poco,19999.0,6,128,1,1024,6.67,0,HD,64,16.0,5000,Qualcomm Sanpdragon,X4 Pro 5G
+1198,poco,9490.0,4,64,1,512,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,M3
+1199,poco,13990.0,4,64,1,1024,6.6,0,HD,50,16.0,5000,Mediatek,M4 Pro 5G
+1201,poco,21999.0,6,64,1,256,6.18,0,HD,12,20.0,4000,Qualcomm Sanpdragon,F1
+1204,poco,11990.0,4,64,1,1024,6.5,0,HD,48,8.0,5000,Mediatek,M3 Pro 5G
+1205,poco,5999.0,3,32,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C3
+1206,poco,19999.0,6,128,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1208,poco,23999.0,6,128,1,1024,6.67,0,HD,48,20.0,5160,Qualcomm Sanpdragon,X3 Pro
+1209,poco,10499.0,4,128,1,1024,6.74,0,HD,50,16.0,5000,Mediatek,M6 5G
+1212,poco,18999.0,8,128,1,1024,6.6,0,HD,50,16.0,5000,Mediatek,M4 Pro 5G
+1213,poco,13990.0,6,64,1,256,6.18,0,HD,12,20.0,4000,Qualcomm Sanpdragon,F1
+1215,poco,7490.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C3
+1216,poco,11990.0,6,64,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1218,poco,19999.0,6,64,1,512,6.67,0,HD,64,20.0,6000,Qualcomm Sanpdragon,X3
+1219,poco,9990.0,6,64,1,512,6.53,0,HD,13,8.0,5000,Mediatek,M2
+1220,poco,6490.0,3,32,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C3
+1221,poco,11990.0,4,64,1,512,6.67,0,HD,48,16.0,5000,Qualcomm Sanpdragon,M2 Pro
+1225,poco,17999.0,8,128,1,1024,6.43,0,HD,64,16.0,5000,Mediatek,M4 Pro
+1228,poco,14323.0,6,128,0,256,6.18,0,HD,12,16.0,4000,other,F1
+1229,poco,12790.0,6,128,1,512,6.53,0,HD,13,8.0,5000,Mediatek,M2
+1230,poco,11480.0,6,128,1,512,6.53,0,HD,13,8.0,5000,Mediatek,M2
+1232,poco,17999.0,6,64,1,512,6.67,0,HD,64,20.0,4500,Qualcomm Sanpdragon,X2
+1233,poco,28490.0,8,128,0,256,6.67,0,HD,64,20.0,4500,Qualcomm Sanpdragon,F4 5G
+1235,poco,17999.0,6,128,1,1024,6.67,0,HD,48,20.0,5160,Qualcomm Sanpdragon,X3 Pro
+1236,poco,11499.0,6,128,1,1024,6.74,0,HD,50,16.0,5000,Mediatek,M6 5G
+1238,poco,11490.0,6,64,1,512,6.53,0,HD,13,8.0,5000,Mediatek,M2
+1239,poco,13499.0,8,256,1,1024,6.74,0,HD,50,16.0,5000,Mediatek,M6 5G
+1245,poco,20999.0,8,256,1,512,6.67,0,HD,64,20.0,4500,Qualcomm Sanpdragon,X2
+1249,poco,14999.0,6,128,1,512,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,M3
+1251,poco,27999.0,6,128,0,256,6.67,0,HD,64,20.0,4500,Qualcomm Sanpdragon,F4 5G
+1255,poco,25999.0,8,128,1,1024,6.67,0,HD,48,20.0,5160,Qualcomm Sanpdragon,X3 Pro
+1257,poco,8999.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C3
+1258,poco,32999.0,6,128,0,256,6.67,0,HD,64,16.0,5065,Mediatek,F3 GT 5G
+1259,poco,18999.0,6,128,1,512,6.67,0,HD,64,20.0,6000,Qualcomm Sanpdragon,X3
+1260,poco,17990.0,8,128,1,512,6.67,0,HD,64,20.0,6000,Qualcomm Sanpdragon,X3
+1261,poco,32999.0,8,256,0,256,6.67,0,HD,64,16.0,5065,Mediatek,F3 GT 5G
+1262,poco,17990.0,6,128,1,1024,6.67,0,HD,48,20.0,5160,Qualcomm Sanpdragon,X3 Pro
+1263,poco,10990.0,6,128,1,512,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,M3
+1264,poco,16990.0,6,128,1,512,6.67,0,HD,64,20.0,6000,Qualcomm Sanpdragon,X3
+1265,poco,10999.0,3,32,1,512,6.53,0,HD,13,5.0,5000,Mediatek,C31
+1267,poco,8990.0,4,64,1,512,6.53,0,HD,13,8.0,5000,Mediatek,M2 Reloaded
+1269,poco,13695.0,6,128,0,256,6.18,0,HD,12,20.0,4000,other,F1
+1270,poco,16999.0,6,128,1,1024,6.6,0,HD,50,16.0,5000,Mediatek,M4 Pro 5G
+1271,poco,21998.0,8,128,1,512,6.67,0,HD,64,20.0,6000,Qualcomm Sanpdragon,X3
+1272,poco,30990.0,8,256,1,256,6.18,0,HD,12,20.0,4000,Qualcomm Sanpdragon,F1
+1274,poco,18999.0,6,128,1,512,6.67,0,HD,64,20.0,4500,Qualcomm Sanpdragon,X2
+1280,realme,15999.0,8,128,1,2048,6.72,0,HD,64,8.0,5000,Mediatek,11x 5G
+1281,realme,14999.0,6,128,1,2048,6.72,0,HD,64,8.0,5000,Mediatek,11x 5G
+1283,realme,25999.0,8,256,0,256,6.7,0,HD,200,32.0,5000,Mediatek,11 Pro+ 5G
+1286,realme,13999.0,6,64,1,1024,6.72,0,HD,64,8.0,5000,Mediatek,C55
+1287,realme,8499.0,4,64,1,1024,6.72,0,HD,64,8.0,5000,Mediatek,C55
+1289,realme,8999.0,4,64,1,2048,6.74,0,HD,50,5.0,5000,other,C51
+1290,realme,13999.0,8,128,1,1024,6.72,0,HD,64,8.0,5000,Mediatek,C55
+1293,realme,11999.0,6,64,1,1024,6.72,0,HD,64,8.0,5000,Mediatek,C55
+1295,realme,27999.0,12,256,0,256,6.7,0,HD,100,16.0,5000,Mediatek,11 Pro 5G
+1299,realme,9499.0,4,128,1,2048,6.74,0,HD,50,5.0,5000,other,C51
+1300,realme,10999.0,6,128,1,2048,6.74,0,HD,108,8.0,5000,other,C53
+1301,realme,9999.0,6,64,1,2048,6.74,0,HD,108,8.0,5000,other,C53
+1302,realme,9999.0,4,128,1,2048,6.74,0,HD,108,8.0,5000,other,C53
+1307,realme,18999.0,8,256,1,2048,6.72,0,HD,108,16.0,5000,Mediatek,11 5G
+1308,realme,21999.0,8,128,0,256,6.7,0,HD,100,16.0,5000,Mediatek,11 Pro 5G
+1309,realme,16999.0,8,128,1,2048,6.72,0,HD,108,16.0,5000,Mediatek,11 5G
+1310,realme,29999.0,12,256,0,256,6.7,0,HD,200,32.0,5000,Mediatek,11 Pro+ 5G
+1314,realme,24999.0,8,256,0,256,6.7,0,HD,100,16.0,5000,Mediatek,11 Pro 5G
+1321,realme,10690.0,6,128,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1322,realme,10258.0,6,128,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1323,realme,13978.0,4,128,0,256,6.72,0,HD,50,16.0,5000,other,Narzo 60x 5G
+1324,realme,10850.0,6,128,0,256,6.72,0,HD,64,16.0,5000,other,Narzo N55
+1325,realme,10190.0,4,64,0,256,6.72,0,HD,64,16.0,5000,other,Narzo N55
+1326,realme,10069.0,4,64,0,256,6.72,0,HD,64,16.0,5000,other,Narzo N55
+1327,realme,10739.0,6,128,0,256,6.72,0,HD,64,16.0,5000,other,Narzo N55
+1328,realme,9999.0,4,64,1,1024,6.4,0,HD,50,16.0,5000,Mediatek,10
+1329,realme,10759.0,8,128,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1330,realme,10788.0,8,128,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1331,realme,8864.0,4,64,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1332,realme,8879.0,4,64,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1333,realme,14588.0,6,128,0,256,6.72,0,HD,50,16.0,5000,other,Narzo 60X 5G
+1334,realme,14253.0,6,128,0,256,6.72,0,HD,50,16.0,5000,other,Narzo 60X 5G
+1335,realme,9148.0,4,64,0,256,6.74,0,HD,50,16.0,5000,other,Narzo N53
+1336,realme,14999.0,6,128,1,2048,6.72,0,HD,50,8.0,5000,Mediatek,C67 5G
+1337,realme,13999.0,4,128,1,2048,6.72,0,HD,50,8.0,5000,Mediatek,C67 5G
+1340,realme,23999.0,8,128,0,256,6.43,0,HD,64,16.0,4500,Qualcomm Sanpdragon,GT 5G
+1341,realme,20899.0,8,256,0,256,6.43,0,HD,64,16.0,5000,other,Narzo 60 5g
+1342,realme,17485.0,8,128,0,256,6.43,0,HD,64,16.0,5000,other,Narzo 60 5G
+1343,realme,17517.0,8,128,0,256,6.43,0,HD,64,16.0,5000,other,Narzo 60 5G
+1344,realme,10980.0,4,64,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1345,realme,7828.0,4,64,0,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i Prime
+1346,realme,12979.0,4,128,0,256,6.72,0,HD,50,16.0,5000,other,Narzo 60X 5G
+1347,realme,10699.0,4,128,1,1024,6.6,0,HD,50,8.0,5000,other,C35
+1348,realme,9699.0,4,64,1,1024,6.6,0,HD,50,8.0,5000,other,C35
+1349,realme,25976.0,12,256,0,256,6.7,0,HD,100,16.0,5000,other,Narzo 60 pro 5G
+1350,realme,27997.0,12,256,0,256,6.7,0,HD,100,16.0,5000,other,Narzo 60 Pro 5G
+1351,realme,19964.0,8,256,0,256,6.43,0,HD,64,16.0,5000,other,Narzo 60 5G
+1352,realme,8379.0,4,64,0,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i Prime
+1355,realme,24999.0,6,128,0,256,6.7,0,HD,108,16.0,5000,Mediatek,10 Pro+ 5G
+1356,realme,13247.0,6,128,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1357,realme,7499.0,2,32,1,256,6.5,0,HD,8,5.0,5000,Mediatek,C20
+1361,realme,25999.0,8,128,0,256,6.7,0,HD,108,16.0,5000,Mediatek,10 Pro+ 5G
+1362,realme,9998.0,4,64,1,256,6.5,0,HD,50,8.0,6000,Mediatek,Narzo 50A
+1364,realme,7999.0,3,32,0,256,6.5,0,HD,8,16.0,5000,other,narzo 50i Prime
+1365,realme,14999.0,4,64,1,1024,6.6,0,HD,50,8.0,5000,Mediatek,9i 5G
+1368,realme,12999.0,8,128,1,1024,6.4,0,HD,50,16.0,5000,Mediatek,10
+1371,realme,6999.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30s
+1372,realme,8499.0,4,64,1,1024,6.5,0,HD,8,5.0,5000,other,C30s
+1374,realme,21999.0,8,128,0,256,6.7,0,HD,50,32.0,5000,Qualcomm Sanpdragon,GT 2 Pro
+1376,realme,10300.0,4,64,1,256,6.5,0,HD,50,8.0,6000,Mediatek,Narzo 50A
+1377,realme,10499.0,4,128,1,256,6.5,0,HD,50,8.0,6000,Mediatek,Narzo 50A
+1378,realme,10319.0,4,128,1,256,6.5,0,HD,50,8.0,6000,Mediatek,Narzo 50A
+1379,realme,20999.0,6,128,1,256,6.6,0,HD,64,16.0,4300,Qualcomm Sanpdragon,6 Pro
+1380,realme,8989.0,4,64,1,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i
+1381,realme,8698.0,3,32,1,256,6.51,0,HD,13,8.0,6000,Mediatek,Narzo 30A
+1383,realme,9999.0,4,64,1,256,6.5,0,HD,12,8.0,5000,Qualcomm Sanpdragon,Narzo 20A
+1384,realme,13999.0,4,64,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,9 5G
+1385,realme,9450.0,4,64,1,256,6.51,0,HD,13,8.0,6000,Mediatek,Narzo 30A
+1386,realme,36999.0,12,256,0,256,6.7,0,HD,50,16.0,4500,Mediatek,GT Neo 3
+1387,realme,11999.0,4,64,1,1024,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,9i
+1388,realme,11929.0,6,128,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1389,realme,9990.0,4,64,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1390,realme,11999.0,4,128,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 10
+1391,realme,8999.0,3,32,1,256,6.5,0,HD,12,8.0,5000,Qualcomm Sanpdragon,Narzo 20A
+1392,realme,12599.0,4,64,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1393,realme,31999.0,8,128,0,256,6.62,0,HD,64,16.0,5000,Qualcomm Sanpdragon,GT Neo 3T
+1394,realme,13999.0,4,128,1,256,6.52,0,HD,48,8.0,6000,Mediatek,Narzo 20
+1395,realme,9999.0,4,64,1,1024,6.5,0,HD,50,5.0,5000,other,C33
+1397,realme,8999.0,3,32,1,1024,6.5,0,HD,50,5.0,5000,other,C33
+1398,realme,6999.0,2,16,1,256,6.1,0,HD,13,5.0,4000,Mediatek,C2
+1399,realme,29999.0,6,128,0,256,6.62,0,HD,64,16.0,5000,Qualcomm Sanpdragon,GT Neo 3T
+1400,realme,11999.0,4,64,1,256,6.5,0,HD,12,8.0,5000,Qualcomm Sanpdragon,Narzo 20A
+1402,realme,33999.0,8,256,0,256,6.62,0,HD,64,16.0,5000,Qualcomm Sanpdragon,GT Neo 3T
+1404,realme,10499.0,4,64,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3i
+1406,realme,10999.0,4,128,0,256,6.5,0,HD,50,8.0,5000,other,C25_Y
+1407,realme,8499.0,3,32,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3i
+1408,realme,8990.0,2,16,1,256,6.2,0,HD,13,5.0,4230,Qualcomm Sanpdragon,C1
+1409,realme,10499.0,4,64,1,256,6.52,0,HD,48,8.0,6000,Mediatek,Narzo 20
+1410,realme,38999.0,8,256,0,256,6.7,0,HD,50,16.0,5000,Mediatek,GT Neo 3
+1411,realme,11499.0,4,128,1,256,6.52,0,HD,48,8.0,6000,Mediatek,Narzo 20
+1412,realme,15999.0,4,64,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,9 5G
+1413,realme,8199.0,4,64,1,1024,6.5,0,HD,8,5.0,5000,other,C30s
+1415,realme,15664.0,6,64,1,256,6.5,0,HD,64,16.0,5000,Mediatek,7
+1416,realme,14999.0,6,64,1,256,6.5,0,HD,48,16.0,4500,Mediatek,Narzo 20 Pro
+1417,realme,17890.0,6,128,0,256,6.6,0,HD,48,16.0,5000,other,narzo 50 5G
+1418,realme,17899.0,6,128,0,256,6.6,0,HD,48,16.0,5000,other,narzo 50 5G
+1421,realme,19999.0,6,128,0,256,6.43,0,HD,64,16.0,4310,Mediatek,X7 5G
+1424,realme,10998.0,4,64,1,256,6.5,0,HD,12,13.0,5000,Qualcomm Sanpdragon,5
+1430,realme,12999.0,4,128,1,256,6.5,0,HD,12,13.0,5000,Qualcomm Sanpdragon,5
+1432,realme,20999.0,8,128,0,256,6.53,0,HD,48,16.0,3765,Qualcomm Sanpdragon,X
+1433,realme,17999.0,6,64,1,256,6.5,0,HD,64,16.0,5000,Mediatek,7
+1434,realme,16999.0,6,128,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30 5G
+1435,realme,11690.0,6,128,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1436,realme,17999.0,4,128,0,256,6.53,0,HD,48,16.0,3765,Qualcomm Sanpdragon,X
+1437,realme,10999.0,3,32,1,256,6.5,0,HD,12,13.0,5000,Qualcomm Sanpdragon,5
+1439,realme,10390.0,4,64,1,256,6.6,0,HD,50,16.0,5000,Mediatek,Narzo 50
+1441,realme,15999.0,6,64,1,256,6.5,0,HD,48,16.0,4300,Mediatek,6i
+1442,realme,7009.0,3,32,0,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i Prime
+1443,realme,15999.0,6,128,1,256,6.5,0,HD,64,16.0,4300,Mediatek,6
+1444,realme,8999.0,4,64,1,256,6.5,0,HD,13,8.0,6000,Mediatek,C25s
+1445,realme,6799.0,2,32,1,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i
+1446,realme,5999.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30
+1447,realme,6870.0,2,32,1,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i
+1449,realme,9999.0,4,128,1,256,6.5,0,HD,13,8.0,6000,Mediatek,C25s
+1453,realme,8999.0,2,32,1,256,6.2,0,HD,13,5.0,4230,Qualcomm Sanpdragon,C1
+1455,realme,13499.0,4,128,1,1024,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,9i
+1456,realme,14499.0,6,128,1,1024,6.6,0,HD,50,16.0,5000,Qualcomm Sanpdragon,9i
+1459,realme,9999.0,3,32,1,256,6.2,0,HD,13,5.0,4230,Qualcomm Sanpdragon,C1
+1462,realme,19674.0,8,128,0,256,6.5,0,HD,64,16.0,4000,Qualcomm Sanpdragon,X2 Pro
+1463,realme,10499.0,4,128,1,1024,6.5,0,HD,50,5.0,5000,other,C33 2023
+1465,realme,14999.0,4,64,0,256,6.6,0,HD,48,16.0,5000,other,narzo 50 5G
+1466,realme,16999.0,8,128,1,256,6.5,0,HD,48,16.0,4500,Mediatek,Narzo 20 Pro
+1467,realme,15499.0,6,128,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,9 5G
+1471,realme,11999.0,4,64,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30
+1472,realme,25999.0,8,256,0,256,6.43,0,HD,64,32.0,4300,Qualcomm Sanpdragon,GT Master Edition
+1474,realme,10998.0,4,64,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30
+1475,realme,11999.0,6,64,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30
+1476,realme,16499.0,4,128,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,8 5G
+1480,realme,24999.0,8,128,0,256,6.62,0,HD,50,16.0,5000,Qualcomm Sanpdragon,GT 2
+1482,realme,19999.0,6,64,0,256,6.5,0,HD,64,16.0,4000,Qualcomm Sanpdragon,X2 Pro
+1483,realme,28999.0,12,256,0,256,6.62,0,HD,50,16.0,5000,Qualcomm Sanpdragon,GT 2
+1486,realme,23999.0,8,128,0,256,6.43,0,HD,64,32.0,4300,Qualcomm Sanpdragon,GT Master Edition
+1489,realme,15999.0,8,128,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30 Pro 5G
+1490,realme,29999.0,8,128,0,256,6.57,0,HD,64,32.0,4200,Qualcomm Sanpdragon,X3 SuperZoom
+1491,realme,18499.0,8,128,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,8 5G
+1492,realme,15499.0,4,64,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,8 5G
+1494,realme,21999.0,6,128,0,256,6.43,0,HD,64,32.0,4300,Qualcomm Sanpdragon,GT Master Edition
+1496,realme,36999.0,12,256,0,256,6.7,0,HD,50,16.0,4500,Mediatek,GT NEO 3
+1497,realme,7999.0,2,32,1,256,6.1,0,HD,13,5.0,4000,Mediatek,C2
+1500,realme,7499.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30s
+1501,realme,9999.0,4,64,1,1024,6.5,0,HD,50,5.0,5000,other,C33 2023
+1503,realme,8499.0,3,32,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3
+1504,realme,11490.0,4,128,1,256,6.5,0,HD,13,8.0,6000,Mediatek,C25s
+1506,realme,8999.0,3,32,1,256,6.1,0,HD,13,5.0,4000,Mediatek,C2
+1508,realme,10499.0,4,64,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3
+1514,realme,14499.0,6,128,1,256,6.4,0,HD,64,16.0,5000,Mediatek,8
+1515,realme,14049.0,6,64,1,256,6.5,0,HD,48,16.0,4300,Mediatek,6i
+1518,realme,9777.0,4,64,1,256,6.51,0,HD,13,8.0,6000,Mediatek,Narzo 30A
+1519,realme,9499.0,3,64,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3
+1520,realme,16999.0,6,128,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30
+1521,realme,29999.0,8,128,0,256,6.55,0,HD,64,32.0,4500,Mediatek,X7 Pro 5G
+1522,realme,13499.0,4,128,1,256,6.4,0,HD,64,16.0,5000,Mediatek,8
+1524,realme,20999.0,8,128,0,256,6.43,0,HD,64,16.0,4310,Mediatek,X7 5G
+1525,realme,11999.0,3,32,1,256,6.52,0,HD,13,8.0,6000,Qualcomm Sanpdragon,C15 Qualcomm Edition
+1528,realme,9999.0,3,32,1,256,6.52,0,HD,13,8.0,6000,Mediatek,C15
+1531,realme,11999.0,4,64,1,256,6.52,0,HD,13,8.0,6000,Mediatek,C15
+1532,realme,7999.0,4,64,1,256,6.5,0,HD,8,5.0,5000,other,Narzo 50i
+1536,realme,10999.0,4,64,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30
+1538,realme,27999.0,8,128,0,256,6.4,0,HD,48,16.0,5000,Mediatek,Narzo 50 Pro 5G
+1540,realme,8999.0,4,64,1,256,6.52,0,HD,12,5.0,5000,Mediatek,C3
+1542,realme,14999.0,4,64,1,1024,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30 5G
+1543,realme,21999.0,8,128,1,256,6.4,0,HD,64,32.0,4500,Qualcomm Sanpdragon,7 Pro
+1545,realme,8999.0,3,32,1,256,6.52,0,HD,12,5.0,5000,Mediatek,C3
+1547,realme,19999.0,6,128,1,256,6.4,0,HD,64,32.0,4500,Qualcomm Sanpdragon,7 Pro
+1554,realme,20990.0,8,128,0,256,6.4,0,HD,48,16.0,5000,Mediatek,Narzo 50 Pro 5G
+1560,realme,7499.0,2,32,1,256,6.5,0,HD,8,5.0,5000,other,C11 2021
+1561,realme,9990.0,4,64,1,256,6.5,0,HD,48,13.0,5000,Qualcomm Sanpdragon,5s
+1563,realme,15990.0,6,64,1,256,6.5,0,HD,48,16.0,5000,Mediatek,Narzo 30 Pro 5G
+1564,realme,5549.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30 - Locked with Airtel Prepaid
+1569,realme,11499.0,4,128,0,256,6.6,0,HD,50,16.0,5000,other,Narzo 50A Prime
+1570,realme,15499.0,8,128,1,256,6.4,0,HD,64,16.0,5000,Mediatek,8
+1574,realme,18999.0,8,128,0,256,6.6,0,HD,48,16.0,5000,other,9 5G Speed Edition
+1576,realme,17999.0,8,128,1,256,6.3,0,HD,48,16.0,4035,Qualcomm Sanpdragon,5 Pro
+1581,realme,15999.0,6,64,1,256,6.3,0,HD,48,16.0,4035,Qualcomm Sanpdragon,5 Pro
+1583,realme,19990.0,8,128,1,256,6.4,0,HD,64,16.0,4000,Qualcomm Sanpdragon,XT
+1586,realme,31999.0,8,128,0,256,6.62,0,HD,64,16.0,5000,Qualcomm Sanpdragon,GT NEO 2
+1590,realme,8999.0,4,64,1,256,6.5,0,HD,8,5.0,5000,other,C11 2021
+1591,realme,14999.0,4,64,1,256,6.3,0,HD,48,16.0,4035,Qualcomm Sanpdragon,5 Pro
+1592,realme,29999.0,12,256,0,256,6.43,0,HD,64,16.0,4500,Mediatek,X7 Max
+1594,realme,12990.0,4,128,1,256,6.5,0,HD,64,16.0,5000,Qualcomm Sanpdragon,7i
+1596,realme,16999.0,8,128,1,256,6.5,0,HD,64,16.0,4300,Mediatek,6
+1597,realme,18999.0,6,128,1,1024,6.72,0,HD,108,16.0,5000,Qualcomm Sanpdragon,10 Pro 5G
+1598,realme,30999.0,8,128,0,256,6.7,0,HD,50,16.0,5000,Mediatek,GT Neo 3
+1599,realme,26999.0,8,128,0,256,6.43,0,HD,64,16.0,4500,Mediatek,X7 Max
+1601,realme,18999.0,6,128,0,256,6.4,0,HD,50,16.0,4500,Mediatek,9 Pro+ 5G
+1602,realme,10490.0,3,32,1,256,6.5,0,HD,12,8.0,5000,Qualcomm Sanpdragon,Narzo 20A
+1604,realme,24990.0,12,256,0,256,6.5,0,HD,64,16.0,4000,Qualcomm Sanpdragon,X2 Pro
+1605,realme,19999.0,8,128,1,1024,6.72,0,HD,108,16.0,5000,Qualcomm Sanpdragon,10 Pro 5G
+1606,realme,9299.0,3,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30 - Locked with Airtel Prepaid
+1610,realme,20999.0,8,128,0,256,6.4,0,HD,50,16.0,4500,Mediatek,9 Pro+ 5G
+1613,realme,31999.0,8,256,0,256,6.4,0,HD,50,16.0,4500,Mediatek,9 Pro+ 5G
+1617,realme,7999.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30s
+1618,realme,14999.0,6,128,1,1024,6.6,0,HD,48,16.0,5000,Qualcomm Sanpdragon,9 5G SE
+1620,realme,17999.0,8,128,1,1024,6.6,0,HD,48,16.0,5000,Qualcomm Sanpdragon,9 5G SE
+1621,realme,18490.0,8,128,1,256,6.5,0,HD,64,16.0,5000,Mediatek,7
+1623,realme,16490.0,4,128,0,256,6.6,0,HD,48,16.0,5000,other,narzo 50 5G
+1625,realme,6049.0,3,32,1,1024,6.5,0,HD,8,5.0,5000,other,C30 - Locked with Airtel Prepaid
+1626,realme,19999.0,8,128,1,256,6.4,0,HD,108,16.0,4500,Qualcomm Sanpdragon,8 Pro
+1628,realme,10990.0,4,64,0,256,6.2,0,HD,13,16.0,4230,other,2
+1629,realme,10499.0,4,64,1,256,6.5,0,HD,13,5.0,5000,Mediatek,C21
+1630,realme,9490.0,3,32,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3
+1631,realme,10999.0,3,32,1,256,6.52,0,HD,13,5.0,6000,Mediatek,C12
+1632,realme,8490.0,3,32,1,256,6.1,0,HD,13,5.0,4000,Mediatek,C2
+1634,realme,47999.0,12,256,0,256,6.44,0,HD,64,32.0,4200,other,X50 Pro
+1635,realme,9990.0,3,64,1,256,6.22,0,HD,13,13.0,4230,Mediatek,3
+1636,realme,17999.0,6,128,1,256,6.4,0,HD,108,16.0,4500,Qualcomm Sanpdragon,8 Pro
+1637,realme,35999.0,12,256,0,256,6.62,0,HD,64,16.0,5000,Qualcomm Sanpdragon,GT NEO 2
+1641,realme,9499.0,3,32,1,256,6.5,0,HD,13,5.0,5000,Mediatek,C21
+1644,realme,9499.0,4,64,1,256,6.52,0,HD,12,5.0,5000,Mediatek,Narzo 10A
+1645,realme,10999.0,4,64,1,256,6.52,0,HD,13,5.0,6000,Mediatek,C12
+1647,realme,9999.0,4,64,1,256,6.52,0,HD,13,5.0,6000,Mediatek,C12
+1651,realme,8999.0,4,64,1,256,6.5,0,HD,50,8.0,5000,other,C25Y
+1652,realme,9990.0,3,32,1,256,6.2,0,HD,13,8.0,4230,Qualcomm Sanpdragon,2
+1653,realme,8990.0,4,64,1,256,6.52,0,HD,12,5.0,5000,Mediatek,C3
+1654,realme,10990.0,4,64,1,256,6.52,0,HD,13,8.0,6000,Qualcomm Sanpdragon,C15 Qualcomm Edition
+1655,realme,17999.0,8,128,1,256,6.4,0,HD,108,16.0,5000,Qualcomm Sanpdragon,9
+1657,realme,15290.0,4,128,0,256,6.6,0,HD,48,16.0,5000,other,narzo 50 5G
+1658,realme,19390.0,6,128,1,1024,6.5,0,HD,64,16.0,5000,Mediatek,8s 5G
+1662,realme,8490.0,3,32,1,256,6.52,0,HD,12,5.0,5000,Mediatek,C3
+1671,realme,13990.0,4,64,1,256,6.3,0,HD,48,16.0,4035,Qualcomm Sanpdragon,5 Pro
+1673,realme,16999.0,6,128,1,256,6.4,0,HD,108,16.0,5000,Qualcomm Sanpdragon,9
+1681,realme,30990.0,8,128,0,256,6.44,0,HD,64,32.0,4200,other,X50 Pro
+1682,realme,17999.0,6,64,1,256,6.6,0,HD,64,16.0,4300,Qualcomm Sanpdragon,6 Pro
+1684,realme,8749.0,4,64,1,1024,6.52,0,HD,13,5.0,5000,other,C31
+1685,realme,8049.0,3,32,1,1024,6.52,0,HD,13,5.0,5000,other,C31
+1688,realme,10999.0,4,128,1,256,6.5,0,HD,13,8.0,6000,Mediatek,C25
+1690,realme,9999.0,4,64,1,256,6.5,0,HD,13,8.0,6000,Mediatek,C25
+1691,realme,9999.0,4,128,1,256,6.5,0,HD,50,8.0,5000,other,C25Y
+1694,realme,47999.0,12,256,0,256,6.44,0,HD,64,32.0,4200,other,X50 Pro 5G
+1695,realme,13990.0,6,64,1,256,6.3,0,HD,16,16.0,3500,Qualcomm Sanpdragon,2 Pro
+1696,realme,13990.0,4,64,1,256,6.3,0,HD,16,16.0,3500,Qualcomm Sanpdragon,2 Pro
+1697,realme,15990.0,6,64,1,256,6.3,0,HD,16,16.0,3500,Qualcomm Sanpdragon,2 Pro
+1698,realme,8999.0,2,32,1,256,6.5,0,HD,13,5.0,5000,Mediatek,C11
+1699,realme,10999.0,4,64,0,256,6.52,0,HD,12,8.0,5000,Qualcomm Sanpdragon,5i
+1700,realme,18999.0,8,128,0,256,6.4,0,HD,64,32.0,4000,Qualcomm Sanpdragon,X2
+1702,realme,11999.0,4,128,0,256,6.52,0,HD,12,8.0,5000,Qualcomm Sanpdragon,5i
+1705,realme,15499.0,6,64,1,256,6.5,0,HD,64,16.0,4300,Mediatek,6
+1706,realme,17999.0,6,128,0,256,6.4,0,HD,64,32.0,4000,Qualcomm Sanpdragon,X2
+1707,realme,15999.0,4,64,0,256,6.4,0,HD,64,32.0,4000,Qualcomm Sanpdragon,X2
+1718,realme,13499.0,6,128,1,256,6.6,0,HD,50,16.0,5000,Mediatek,8i
+1720,realme,11499.0,4,64,1,256,6.6,0,HD,50,16.0,5000,Mediatek,8i
+1722,realme,12999.0,6,64,1,256,6.6,0,HD,64,16.0,4300,Qualcomm Sanpdragon,6 Pro
+1724,realme,12490.0,4,64,1,256,6.3,0,HD,16,16.0,3500,Qualcomm Sanpdragon,2 Pro
+1725,realme,15499.0,6,128,0,256,6.72,0,HD,50,8.0,5000,Mediatek,C67 5g
+1726,redmi,6999.0,4,64,1,1024,6.71,0,HD,50,5.0,5000,Mediatek,12C
+1727,redmi,9499.0,4,128,1,1024,6.79,0,HD,50,8.0,5000,Mediatek,12
+1729,redmi,10999.0,6,128,1,1024,6.79,0,HD,50,8.0,5000,Mediatek,12
+1733,redmi,13773.0,6,128,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1734,redmi,13319.0,6,128,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1735,redmi,13700.0,6,128,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1736,redmi,13175.0,4,128,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1737,redmi,5499.0,2,64,1,1024,6.52,0,HD,8,5.0,5000,Mediatek,A2
+1738,redmi,27999.0,8,256,0,256,6.67,0,HD,200,16.0,4980,Mediatek,Note 12 Pro+ 5G
+1741,redmi,15679.0,8,256,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1742,redmi,15448.0,8,256,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1743,redmi,21999.0,6,128,0,256,6.67,0,HD,50,16.0,5000,Mediatek,Note 12 Pro 5G
+1745,redmi,16999.0,6,128,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,Note 12 5G
+1747,redmi,11999.0,6,64,1,1024,6.67,0,HD,50,13.0,5000,Qualcomm Sanpdragon,Note 12
+1748,redmi,12844.0,4,128,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1749,redmi,10796.0,8,256,0,256,6.74,0,HD,50,16.0,5000,other,13c
+1750,redmi,15412.0,8,256,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1751,redmi,8949.0,4,128,0,256,6.74,0,HD,50,16.0,5000,other,13c
+1753,redmi,13469.0,6,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1754,redmi,15499.0,4,128,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,Note 12 5G
+1756,redmi,7590.0,4,128,1,1024,6.52,0,HD,8,5.0,5000,other,A2+
+1758,redmi,7709.0,4,128,1,1024,6.52,0,HD,8,5.0,5000,other,A2+
+1759,redmi,18999.0,8,256,1,1024,6.67,0,HD,48,13.0,5000,Qualcomm Sanpdragon,Note 12 5G
+1760,redmi,13495.0,6,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1761,redmi,13999.0,6,128,1,1024,6.67,0,HD,50,13.0,5000,Qualcomm Sanpdragon,Note 12
+1763,redmi,13599.0,4,128,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1766,redmi,13699.0,6,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1768,redmi,7373.0,4,128,1,1024,6.52,0,HD,8,5.0,5000,other,A2+
+1769,redmi,23999.0,8,256,0,256,6.67,0,HD,50,16.0,5000,Mediatek,Note 12 Pro 5G
+1770,redmi,25999.0,12,256,0,256,6.67,0,HD,50,16.0,5000,Mediatek,Note 12 Pro 5G
+1771,redmi,11508.0,4,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1775,redmi,11604.0,4,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1776,redmi,15399.0,8,256,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1779,redmi,9990.0,6,128,0,256,6.53,0,HD,13,16.0,5000,other,10A SPORT
+1781,redmi,10854.0,8,256,0,256,6.74,0,HD,50,16.0,5000,other,13c
+1783,redmi,11678.0,4,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1785,redmi,13465.0,6,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1788,redmi,10249.0,6,128,1,512,6.58,0,HD,50,8.0,5000,Mediatek,11 Prime
+1789,redmi,11505.0,4,128,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1790,redmi,8699.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9i Sport
+1792,redmi,9999.0,6,128,0,256,6.53,0,HD,13,16.0,5000,other,10A SPORT
+1793,redmi,15320.0,8,256,0,256,6.79,0,HD,50,16.0,5000,other,12 5G
+1794,redmi,9790.0,4,128,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9i
+1797,redmi,12999.0,6,128,1,1024,6.7,0,HD,50,5.0,6000,Qualcomm Sanpdragon,10
+1801,redmi,9490.0,4,128,0,256,6.74,0,HD,50,16.0,5000,other,13C
+1802,redmi,14499.0,6,128,0,256,6.43,0,HD,50,16.0,5000,other,Note 11
+1804,redmi,14489.0,6,128,0,256,6.43,0,HD,50,16.0,5000,other,Note 11
+1805,redmi,15479.0,8,256,0,256,6.74,0,HD,50,16.0,5000,other,13c 5G
+1806,redmi,12990.0,6,64,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1807,redmi,8499.0,3,32,1,512,6.52,0,HD,8,5.0,5000,Mediatek,A1+
+1808,redmi,26990.0,6,128,0,256,6.6,0,HD,64,16.0,5080,Mediatek,K50i 5G
+1809,redmi,30999.0,12,256,0,256,6.67,0,HD,200,16.0,4980,Mediatek,Note 12 Pro+ 5G
+1811,redmi,14999.0,6,64,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1812,redmi,10999.0,4,64,1,1024,6.7,0,HD,50,5.0,6000,Qualcomm Sanpdragon,10
+1813,redmi,12780.0,6,64,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1814,redmi,10499.0,4,64,1,512,6.53,0,HD,13,8.0,5020,Mediatek,9 Prime
+1815,redmi,13999.0,6,128,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+1817,redmi,13380.0,4,64,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+1818,redmi,13980.0,6,128,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+1819,redmi,12896.0,4,64,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+1820,redmi,8860.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9 Activ
+1821,redmi,8180.0,4,64,0,256,6.52,0,HD,8,16.0,5000,other,A2+
+1822,redmi,7999.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9i
+1823,redmi,13999.0,6,128,0,256,6.67,0,HD,48,16.0,5020,other,NOTE 10 LITE
+1824,redmi,15990.0,8,128,0,256,6.43,0,HD,50,16.0,5000,other,Note 11s
+1826,redmi,11490.0,4,64,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1827,redmi,9000.0,3,32,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1828,redmi,8399.0,4,64,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1829,redmi,8380.0,4,64,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1830,redmi,17490.0,8,128,0,256,6.6,0,HD,50,16.0,5000,other,Note 11T 5G
+1832,redmi,10870.0,4,64,1,1024,6.7,0,HD,50,5.0,6000,Qualcomm Sanpdragon,10
+1833,redmi,16990.0,8,128,0,256,6.6,0,HD,50,16.0,5000,other,Note 11T 5G
+1835,redmi,17999.0,6,128,1,512,6.67,0,HD,64,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro
+1836,redmi,15490.0,6,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1837,redmi,6799.0,4,64,1,1024,6.52,0,HD,8,5.0,5000,Mediatek,A2
+1840,redmi,11499.0,6,64,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 11 SE
+1841,redmi,8999.0,6,128,1,1024,6.71,0,HD,50,5.0,5000,Mediatek,12C
+1842,redmi,6250.0,2,32,0,256,6.52,0,HD,5,16.0,5000,other,A1
+1843,redmi,12498.0,6,128,0,256,6.67,0,HD,48,16.0,5020,other,Note 10 Lite
+1844,redmi,22999.0,8,128,0,256,6.67,0,HD,50,16.0,5000,Mediatek,Note 12 Pro 5G
+1846,redmi,13499.0,6,64,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1847,redmi,8290.0,4,64,0,256,6.52,0,HD,8,16.0,5000,other,A2+
+1851,redmi,6779.0,2,32,0,256,6.52,0,HD,5,16.0,5000,other,A1
+1852,redmi,11499.0,6,128,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9 Activ
+1853,redmi,14499.0,6,128,0,256,6.58,0,HD,5,5.0,5000,other,11 Prime 5G
+1854,redmi,11999.0,4,64,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1855,redmi,12980.0,4,64,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+1857,redmi,19890.0,6,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+1858,redmi,12999.0,4,64,1,512,6.58,0,HD,50,8.0,5000,Mediatek,11 Prime
+1861,redmi,11840.0,4,64,0,256,6.5,0,HD,50,16.0,6000,other,10 Prime 2022
+1862,redmi,17490.0,8,128,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1863,redmi,10990.0,6,128,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9 Activ
+1864,redmi,11777.0,4,64,0,256,6.43,0,HD,50,16.0,5000,other,Note 11
+1865,redmi,15400.0,6,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1868,redmi,14990.0,6,128,1,512,6.43,0,HD,48,13.0,5000,Qualcomm Sanpdragon,Note 10
+1870,redmi,7990.0,4,64,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1871,redmi,13980.0,4,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1872,redmi,6799.0,2,32,0,256,6.52,0,HD,5,5.0,5000,other,A1
+1873,redmi,16499.0,6,128,0,256,6.6,0,HD,50,16.0,5000,other,Note 11T 5G
+1874,redmi,16999.0,6,128,0,256,6.56,0,HD,48,8.0,5000,Mediatek,Note 10T 5G
+1875,redmi,19999.0,6,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+1876,redmi,10378.0,6,128,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9 Activ
+1877,redmi,7499.0,2,32,1,512,6.22,0,HD,13,8.0,5000,Qualcomm Sanpdragon,8A Dual
+1878,redmi,10690.0,4,64,1,1024,6.7,0,HD,50,5.0,6000,Qualcomm Sanpdragon,10
+1879,redmi,17999.0,8,128,1,512,6.53,0,HD,64,20.0,4500,Mediatek,Note 8 Pro
+1880,redmi,16999.0,6,64,1,512,6.53,0,HD,64,20.0,4500,Mediatek,Note 8 Pro
+1883,redmi,7890.0,3,32,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1884,redmi,16499.0,6,128,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1885,redmi,15499.0,8,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1886,redmi,15150.0,6,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1887,redmi,7690.0,3,32,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1889,redmi,12690.0,4,64,0,256,6.43,0,HD,50,16.0,5000,other,Note 11
+1890,redmi,14760.0,6,128,0,256,6.67,0,HD,48,16.0,5020,other,NOTE 10 LITE
+1891,redmi,13880.0,4,64,0,256,6.58,0,HD,50,16.0,5000,other,11 Prime 5G
+1893,redmi,15700.0,4,128,0,256,6.67,0,HD,48,16.0,5020,other,NOTE 10 LITE
+1894,redmi,15748.0,8,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1895,redmi,8443.0,4,64,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1896,redmi,8488.0,4,64,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1898,redmi,29999.0,8,256,0,256,6.6,0,HD,64,16.0,5080,Mediatek,K50i 5G
+1899,redmi,12790.0,6,64,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1901,redmi,14973.0,6,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+1902,redmi,17480.0,8,128,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1904,redmi,11999.0,4,64,0,256,6.5,0,HD,8,16.0,6000,other,10 Prime 2022
+1905,redmi,13499.0,6,128,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+1906,redmi,13385.0,4,64,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+1908,redmi,8819.0,4,64,0,256,6.53,0,HD,13,16.0,5000,other,9 Activ
+1909,redmi,11890.0,4,64,0,256,6.43,0,HD,50,13.0,5000,other,Note 11
+1910,redmi,13990.0,6,64,0,256,6.43,0,HD,50,13.0,5000,other,Note 11
+1911,redmi,11499.0,4,64,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+1912,redmi,11599.0,4,64,0,256,6.5,0,HD,50,16.0,6000,other,10 Prime 2022
+1914,redmi,11890.0,6,64,0,256,6.43,0,HD,50,16.0,5000,other,Note 11
+1915,redmi,25990.0,6,128,0,256,6.6,0,HD,64,16.0,5080,Mediatek,K50i 5G
+1919,redmi,12390.0,4,64,0,256,6.67,0,HD,48,16.0,5020,other,NOTE 10 LITE
+1920,redmi,12899.0,4,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1922,redmi,14400.0,6,128,0,256,6.58,0,HD,5,5.0,5000,other,11 Prime 5G
+1923,redmi,14999.0,6,128,1,512,6.5,0,HD,50,8.0,6000,Mediatek,10 Prime
+1926,redmi,17991.0,6,128,0,256,6.6,0,HD,50,16.0,5000,other,Note 11T 5G
+1927,redmi,7990.0,2,32,0,256,6.52,0,HD,8,16.0,5000,other,A2+
+1928,redmi,18820.0,6,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+1929,redmi,7990.0,3,32,0,256,6.53,0,HD,13,16.0,5000,other,10A
+1930,redmi,12769.0,4,64,1,512,6.43,0,HD,48,13.0,5000,Qualcomm Sanpdragon,Note 10
+1931,redmi,11990.0,4,128,0,256,6.67,0,HD,48,16.0,5020,other,NOTE 10 LITE
+1932,redmi,10990.0,4,64,0,256,6.67,0,HD,48,16.0,5020,other,NOTE 10 LITE
+1935,redmi,17999.0,6,128,0,256,6.6,0,HD,50,16.0,5000,other,Note 11T 5G
+1936,redmi,14990.0,6,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1937,redmi,13990.0,6,128,1,512,6.5,0,HD,50,8.0,6000,Mediatek,10 Prime
+1939,redmi,14999.0,4,64,0,256,6.56,0,HD,48,8.0,5000,Mediatek,Note 10T 5G
+1940,redmi,8790.0,4,64,1,512,6.53,0,HD,13,5.0,5000,Mediatek,9i Sport
+1941,redmi,11999.0,4,64,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+1943,redmi,17999.0,6,128,1,512,6.53,0,HD,64,20.0,4500,Mediatek,Note 8 Pro
+1945,redmi,8999.0,2,32,1,1024,6.52,0,HD,8,5.0,5000,Mediatek,A2
+1946,redmi,12490.0,6,64,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 11 SE
+1949,redmi,11495.0,6,64,0,256,6.43,0,HD,50,16.0,5000,other,Note 11
+1950,redmi,7999.0,4,128,1,1024,6.71,0,HD,50,5.0,5000,Mediatek,12C
+1951,redmi,12980.0,4,64,1,512,6.43,0,HD,48,13.0,5000,Qualcomm Sanpdragon,Note 10
+1952,redmi,10999.0,4,64,0,256,6.56,0,HD,48,16.0,5000,other,Note 10 JE 5G
+1953,redmi,13890.0,4,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1955,redmi,13499.0,4,64,0,256,6.58,0,HD,50,16.0,5000,other,11 Prime 5G
+1956,redmi,13799.0,6,128,1,512,6.5,0,HD,50,8.0,6000,Mediatek,10 Prime
+1957,redmi,11999.0,4,64,0,256,6.56,0,HD,48,16.0,5000,other,Note 10 JE 5G
+1959,redmi,7290.0,2,32,1,512,6.22,0,HD,13,8.0,5000,Qualcomm Sanpdragon,8A Dual
+1961,redmi,29890.0,8,256,0,256,6.6,0,HD,64,16.0,5080,Mediatek,K50i 5G
+1962,redmi,12490.0,6,64,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1963,redmi,18888.0,8,128,0,256,6.6,0,HD,50,16.0,5000,other,Note 11T 5G
+1964,redmi,10999.0,3,32,0,256,6.3,0,HD,48,16.0,4000,other,Note 7S
+1965,redmi,13099.0,4,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1966,redmi,13996.0,6,128,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+1967,redmi,15999.0,6,128,0,256,6.56,0,HD,48,8.0,5000,Mediatek,Note 10T 5G
+1969,redmi,16935.0,6,128,0,256,6.67,0,HD,64,16.0,5020,other,Note 10 Pro
+1970,redmi,12970.0,6,64,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1971,redmi,11999.0,6,64,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 11 SE
+1972,redmi,16400.0,8,128,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1973,redmi,7499.0,2,32,1,512,6.52,0,HD,8,5.0,5000,Mediatek,A1+
+1974,redmi,8499.0,2,32,1,512,6.22,0,HD,13,8.0,5000,Qualcomm Sanpdragon,8A Dual
+1977,redmi,13890.0,6,128,0,256,6.56,0,HD,48,8.0,5000,Mediatek,Note 10T 5G
+1979,redmi,12015.0,4,128,0,256,6.5,0,HD,50,16.0,6000,other,10 Prime 2022
+1980,redmi,17599.0,6,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+1981,redmi,10390.0,4,128,0,256,6.53,0,HD,13,16.0,5000,other,9
+1982,redmi,13390.0,6,128,1,512,6.43,0,HD,64,13.0,5000,Mediatek,Note 10S
+1983,redmi,11650.0,4,128,1,512,6.53,0,HD,13,8.0,5020,Mediatek,9 Prime
+1984,redmi,13950.0,6,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1985,redmi,22990.0,8,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+1986,redmi,14996.0,6,64,1,512,6.67,0,HD,64,32.0,5020,Qualcomm Sanpdragon,Note 9 Pro Max
+1987,redmi,13030.0,4,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+1988,redmi,13499.0,4,128,1,512,6.53,0,HD,48,16.0,5020,Mediatek,Note 9
+1989,redmi,11790.0,4,128,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+1997,redmi,22689.0,8,128,1,512,6.67,0,HD,64,32.0,5020,Qualcomm Sanpdragon,Note 9 Pro Max
+1998,redmi,19999.0,8,128,0,256,6.43,0,HD,108,16.0,5000,other,Note 11S
+2002,redmi,20729.0,8,128,1,512,6.67,0,HD,64,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro
+2003,redmi,9999.0,4,64,0,256,6.71,0,HD,50,16.0,6000,other,10
+2004,redmi,11949.0,4,128,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+2006,redmi,17999.0,6,128,1,512,6.67,0,HD,64,32.0,5020,Qualcomm Sanpdragon,Note 9 Pro Max
+2008,redmi,13365.0,6,128,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+2009,redmi,18999.0,6,128,0,256,6.67,0,HD,64,16.0,5020,other,Note 10 Pro
+2010,redmi,14849.0,6,64,1,512,6.67,0,HD,64,32.0,5020,Qualcomm Sanpdragon,Note 9 Pro Max
+2011,redmi,13835.0,6,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+2012,redmi,17989.0,6,64,1,512,6.67,0,HD,64,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro
+2014,redmi,11390.0,4,128,1,512,6.53,0,HD,13,8.0,5000,Mediatek,9 Prime
+2017,redmi,18999.0,6,128,1,512,6.53,0,HD,48,13.0,5020,Mediatek,Note 9
+2018,redmi,16499.0,6,64,1,512,6.53,0,HD,64,20.0,4500,Mediatek,Note 8 Pro
+2020,redmi,16999.0,8,128,1,512,6.53,0,HD,64,20.0,4500,Mediatek,Note 8 Pro
+2021,redmi,20990.0,8,128,1,512,6.67,0,HD,64,32.0,5020,Qualcomm Sanpdragon,Note 9 Pro Max
+2022,redmi,14999.0,6,128,0,256,6.58,0,HD,5,16.0,5000,other,11 Prime 5G
+2023,redmi,20479.0,8,128,0,256,6.67,0,HD,64,16.0,5020,other,Note 10 Pro
+2024,redmi,20414.0,8,128,0,256,6.67,0,HD,64,16.0,5020,other,Note 10 Pro
+2025,redmi,20489.0,8,128,0,256,6.67,0,HD,64,16.0,5020,other,Note 10 Pro
+2026,redmi,16490.0,6,128,1,512,6.53,0,HD,64,20.0,4500,Mediatek,Note 8 Pro
+2027,redmi,17638.0,6,64,1,512,6.67,0,HD,64,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro
+2028,redmi,11899.0,8,128,0,256,6.71,0,HD,50,16.0,6000,other,10
+2029,redmi,11999.0,4,64,1,512,6.53,0,HD,13,8.0,5020,Mediatek,9 Prime
+2030,redmi,8995.0,4,128,0,256,6.53,0,HD,48,8.0,6000,Qualcomm Sanpdragon,9 Power
+2031,redmi,20990.0,8,128,0,256,6.67,0,HD,64,16.0,5020,other,Note 9 Pro Max
+2032,redmi,24999.0,8,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+2035,redmi,23999.0,8,256,0,256,6.6,0,HD,64,16.0,5080,Mediatek,K50i 5G
+2038,redmi,20999.0,8,128,1,512,6.67,0,HD,108,16.0,5020,Qualcomm Sanpdragon,Note 10 Pro Max
+2040,redmi,16999.0,4,128,0,256,6.5,0,HD,50,16.0,6000,other,10 Prime 2022
+2041,redmi,16999.0,4,128,0,256,6.5,0,HD,8,16.0,6000,other,10 Prime 2022
+2042,samsung,32999.0,8,128,0,256,6.4,0,HD,12,32.0,4500,Qualcomm Sanpdragon,Galaxy S21 FE 5G with Snapdragon 888
+2044,samsung,124999.0,12,256,0,256,6.8,0,HD,200,12.0,5000,Qualcomm Sanpdragon,Galaxy S23 Ultra 5G
+2045,samsung,16999.0,6,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G
+2047,samsung,20499.0,8,128,1,1024,6.5,0,HD,50,13.0,6000,Exynos,Galaxy F34 5G
+2048,samsung,45999.0,8,128,0,256,6.7,0,HD,12,10.0,3300,Qualcomm Sanpdragon,Galaxy Z Flip3 5G
+2049,samsung,13309.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M14 5G
+2050,samsung,9999.0,4,64,1,1024,6.6,0,HD,50,8.0,6000,Exynos,Galaxy F13
+2053,samsung,28499.0,8,128,0,256,6.4,0,HD,12,32.0,4500,other,Galaxy S21 FE 5G
+2054,samsung,9142.0,4,64,0,256,6.6,0,HD,50,16.0,6000,other,GALAXY M13
+2055,samsung,18638.0,8,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G
+2057,samsung,16999.0,6,128,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14 5G
+2058,samsung,10999.0,4,128,1,1024,6.6,0,HD,50,8.0,6000,Exynos,Galaxy F13
+2059,samsung,19192.0,8,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G without charger
+2061,samsung,28999.0,8,128,1,1024,6.6,0,HD,48,13.0,5000,Mediatek,Galaxy A34 5G
+2062,samsung,13475.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M14 5G
+2063,samsung,41999.0,8,256,0,256,6.4,0,HD,12,32.0,4500,Qualcomm Sanpdragon,Galaxy S21 FE 5G with Snapdragon 888
+2064,samsung,7699.0,4,64,0,256,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy M04
+2065,samsung,18999.0,8,128,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14 5G
+2066,samsung,30999.0,8,256,1,1024,6.6,0,HD,48,13.0,5000,Mediatek,Galaxy A34 5G
+2068,samsung,8689.0,4,128,0,256,6.5,0,HD,13,16.0,5000,Mediatek,Galaxy M04
+2069,samsung,38999.0,8,256,1,1024,6.4,0,HD,50,32.0,5000,Exynos,Galaxy A54 5G
+2072,samsung,8088.0,4,128,0,256,6.5,0,HD,13,16.0,5000,Mediatek,Galaxy M04
+2077,samsung,19190.0,8,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G without charger
+2078,samsung,6998.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,Galaxy A03 Core
+2084,samsung,79999.0,8,256,0,256,6.1,0,HD,50,12.0,3900,Qualcomm Sanpdragon,Galaxy S23 5G
+2085,samsung,13099.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M14 5G
+2086,samsung,11999.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M13
+2088,samsung,154999.0,12,256,0,256,6.2,0,HD,50,16.0,4400,Qualcomm Sanpdragon,Galaxy Z Fold5
+2089,samsung,8999.0,4,64,0,256,6.6,0,HD,50,16.0,6000,other,GALAXY M13
+2090,samsung,16327.0,6,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G without charger
+2092,samsung,21999.0,6,128,1,1024,6.6,0,HD,50,8.0,5000,Qualcomm Sanpdragon,Galaxy A23 5G
+2093,samsung,22999.0,8,128,1,1024,6.5,0,HD,64,32.0,4500,Qualcomm Sanpdragon,Galaxy A52
+2095,samsung,12029.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,GALAXY M13
+2098,samsung,14499.0,4,64,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14 5G
+2100,samsung,99999.0,8,256,0,256,6.7,0,HD,12,10.0,3700,Qualcomm Sanpdragon,Galaxy Z Flip5
+2101,samsung,58390.0,8,256,0,256,6.7,0,HD,12,10.0,3300,Qualcomm Sanpdragon,Galaxy Z Flip3 5G
+2102,samsung,19488.0,8,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G without charger
+2104,samsung,16490.0,8,128,1,1024,6.6,0,HD,50,8.0,5000,other,Galaxy A23
+2108,samsung,23999.0,8,128,1,1024,6.6,0,HD,50,8.0,5000,Qualcomm Sanpdragon,Galaxy A23 5G
+2109,samsung,36999.0,8,128,1,1024,6.4,0,HD,50,32.0,5000,Exynos,Galaxy A54 5G
+2110,samsung,18499.0,6,128,1,1024,6.6,0,HD,50,8.0,5000,Qualcomm Sanpdragon,Galaxy F23 5G
+2111,samsung,15490.0,6,128,1,1024,6.6,0,HD,64,8.0,5000,Mediatek,Galaxy F42 5G
+2114,samsung,16228.0,6,128,0,256,6.5,0,HD,50,16.0,6000,other,Galaxy M34 5G
+2117,samsung,18999.0,8,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2118,samsung,27599.0,8,128,0,256,6.5,0,HD,12,32.0,4500,other,Galaxy S20 FE 5G
+2120,samsung,7299.0,4,64,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy M04
+2121,samsung,134999.0,12,512,0,256,6.8,0,HD,200,12.0,5000,Qualcomm Sanpdragon,Galaxy S23 Ultra 5G
+2122,samsung,74999.0,8,128,0,256,6.1,0,HD,50,12.0,3900,Qualcomm Sanpdragon,Galaxy S23 5G
+2123,samsung,12999.0,4,64,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14
+2126,samsung,59999.0,8,128,0,256,6.4,0,HD,50,10.0,4500,Exynos,Galaxy S23 FE
+2130,samsung,12312.0,4,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M14 5G
+2132,samsung,31999.0,6,128,1,1024,6.5,0,HD,64,32.0,5000,Exynos,Galaxy A53
+2135,samsung,34999.0,8,256,1,1024,6.5,0,HD,64,32.0,5000,Exynos,Galaxy A53
+2137,samsung,79999.0,8,128,0,256,6.7,0,HD,12,10.0,3700,Qualcomm Sanpdragon,Galaxy Z Flip4 5G
+2138,samsung,11499.0,4,64,1,1024,6.4,0,HD,48,13.0,6000,Mediatek,Galaxy F22
+2139,samsung,16799.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2141,samsung,8888.0,3,32,0,256,6.5,0,HD,48,5.0,5000,other,Galaxy A03
+2142,samsung,34299.0,8,128,1,1024,6.5,0,HD,64,32.0,5000,Exynos,Galaxy A53
+2143,samsung,20990.0,8,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2144,samsung,109999.0,8,512,0,256,6.7,0,HD,12,10.0,3700,Qualcomm Sanpdragon,Galaxy Z Flip5
+2145,samsung,18989.0,8,128,0,256,6.6,0,HD,50,13.0,5000,Exynos,A14 5g
+2146,samsung,11249.0,4,64,1,1024,6.6,0,HD,50,8.0,5000,Exynos,Galaxy A13
+2147,samsung,8990.0,4,64,0,256,6.5,0,HD,13,5.0,5000,Qualcomm Sanpdragon,M02s
+2148,samsung,28999.0,8,128,1,1024,6.5,0,HD,64,32.0,4500,Qualcomm Sanpdragon,Galaxy A52
+2149,samsung,11499.0,4,64,1,1024,6.5,0,HD,48,8.0,5000,Mediatek,Galaxy A12
+2150,samsung,14999.0,6,128,1,1024,6.72,0,HD,50,13.0,5000,other,Galaxy A05s
+2151,samsung,41999.0,8,128,1,1024,6.7,0,HD,108,32.0,5000,Qualcomm Sanpdragon,Galaxy A73 5G
+2152,samsung,11500.0,3,32,1,256,5.6,0,HD,13,8.0,3000,Exynos,Galaxy J6
+2154,samsung,17499.0,4,128,0,256,6.5,0,HD,50,5.0,5000,Exynos,Galaxy A04s
+2155,samsung,59999.0,8,128,0,256,6.6,0,HD,50,10.0,4500,Qualcomm Sanpdragon,Galaxy S22 Plus 5G
+2156,samsung,11999.0,4,64,1,512,6.515,0,HD,48,8.0,6000,Exynos,Galaxy F12
+2157,samsung,15899.0,6,128,1,1024,6.72,0,HD,50,13.0,5000,other,Galaxy A05s
+2158,samsung,13499.0,6,128,1,1024,6.4,0,HD,48,13.0,6000,Mediatek,Galaxy F22
+2159,samsung,7199.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,Galaxy A03 Core
+2160,samsung,15999.0,6,128,1,1024,6.4,0,HD,48,13.0,5000,Mediatek,Galaxy A22
+2161,samsung,18499.0,6,128,1,1024,6.6,0,HD,50,8.0,5000,other,Galaxy A23
+2162,samsung,18896.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2164,samsung,44999.0,8,256,1,1024,6.7,0,HD,108,32.0,5000,Qualcomm Sanpdragon,Galaxy A73 5G
+2165,samsung,14499.0,4,64,1,1024,6.6,0,HD,50,8.0,5000,Exynos,Galaxy A13
+2166,samsung,139999.0,12,256,0,256,7.6,0,HD,50,10.0,4400,Qualcomm Sanpdragon,Galaxy Z Fold4 5G
+2167,samsung,24990.0,6,128,1,1024,6.4,0,HD,48,13.0,5000,Exynos,Galaxy A33
+2168,samsung,16999.0,6,128,1,1024,6.5,0,HD,48,13.0,5000,Mediatek,M32 5G
+2169,samsung,27900.0,8,128,0,256,6.5,0,HD,12,16.0,4500,other,Galaxy S20 FE
+2170,samsung,30500.0,8,128,1,512,6.7,0,HD,64,32.0,4500,Qualcomm Sanpdragon,Galaxy A70s
+2171,samsung,12499.0,4,64,0,256,6.5,0,HD,50,16.0,5000,other,GALAXY M13 5G
+2172,samsung,10300.0,3,32,0,256,6.5,0,HD,48,5.0,5000,other,Galaxy A03
+2173,samsung,84999.0,8,256,0,256,6.7,0,HD,12,10.0,3700,Qualcomm Sanpdragon,Galaxy Z Flip4 5G
+2174,samsung,14390.0,6,128,0,256,6.5,0,HD,50,16.0,5000,other,GALAXY M13 5G
+2175,samsung,13390.0,4,128,1,1024,6.6,0,HD,50,8.0,5000,Exynos,Galaxy A13
+2176,samsung,26980.0,6,128,1,1024,6.4,0,HD,48,13.0,5000,Exynos,Galaxy A33
+2177,samsung,28499.0,8,128,0,256,6.4,0,HD,12,32.0,4500,Exynos,Galaxy S21 FE 5G
+2178,samsung,9999.0,3,64,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy A04e
+2179,samsung,18499.0,4,128,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14
+2180,samsung,24990.0,8,128,0,256,6.7,0,HD,32,16.0,5000,other,Galaxy M52 5G
+2181,samsung,22999.0,8,128,1,1024,6.6,0,HD,64,8.0,5000,Mediatek,Galaxy F42 5G
+2182,samsung,13499.0,4,128,0,256,6.5,0,HD,50,5.0,5000,Exynos,Galaxy A04s
+2183,samsung,53999.0,8,128,1,1024,6.5,0,HD,12,32.0,4500,Exynos,Galaxy S20 FE
+2184,samsung,9499.0,3,64,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy A04e
+2185,samsung,22990.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2187,samsung,15899.0,6,128,0,256,6.7,0,HD,50,13.0,5000,Qualcomm Sanpdragon,Galaxy A05s
+2188,samsung,101999.0,8,128,0,256,6.6,0,HD,50,10.0,4500,Qualcomm Sanpdragon,Galaxy S22 Plus 5G
+2189,samsung,12999.0,4,128,1,512,6.515,0,HD,48,8.0,6000,Exynos,Galaxy F12
+2190,samsung,60999.0,8,256,0,256,6.1,0,HD,50,16.0,3700,other,Galaxy S22 5G
+2191,samsung,15190.0,6,128,1,1024,6.6,0,HD,50,8.0,5000,other,Galaxy A23
+2192,samsung,11990.0,3,32,1,512,6.4,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Galaxy M11
+2193,samsung,149999.0,12,512,0,256,7.6,0,HD,50,10.0,4400,Qualcomm Sanpdragon,Galaxy Z Fold4 5G
+2194,samsung,164999.0,12,512,0,256,7.6,0,HD,50,10.0,4400,Qualcomm Sanpdragon,Galaxy Z Fold4 5G
+2195,samsung,7299.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,Galaxy A03 Core
+2196,samsung,13499.0,4,128,1,1024,6.72,0,HD,50,13.0,5000,other,Galaxy A05s
+2197,samsung,88999.0,8,256,0,256,6.6,0,HD,50,10.0,4500,Qualcomm Sanpdragon,Galaxy S22 Plus 5G
+2198,samsung,18990.0,6,128,0,256,6.59,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2199,samsung,23990.0,6,128,0,256,6.7,0,HD,64,16.0,5000,other,Galaxy M52 5G
+2200,samsung,21111.0,8,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2201,samsung,92999.0,12,256,0,256,6.8,0,HD,108,40.0,5000,Exynos,Galaxy S21 Ultra
+2202,samsung,130376.0,12,256,0,256,6.8,0,HD,108,40.0,5000,other,Galaxy S22 ultra 5G
+2203,samsung,14499.0,6,128,1,512,6.4,0,HD,64,32.0,6000,Exynos,Galaxy F41
+2204,samsung,177999.0,12,256,0,256,7.6,0,HD,50,10.0,4400,Qualcomm Sanpdragon,Galaxy Z Fold4 5G
+2205,samsung,15889.0,6,128,1,1024,6.72,0,HD,50,13.0,5000,other,Galaxy A05s
+2206,samsung,9850.0,3,64,0,256,6.5,0,HD,13,5.0,5000,Mediatek,A04 e
+2207,samsung,39890.0,8,128,1,1024,6.7,0,HD,64,10.0,4500,Exynos,Galaxy S20+
+2208,samsung,54200.0,8,128,0,256,6.4,0,HD,50,10.0,4500,Qualcomm Sanpdragon,Galaxy S23 FE
+2209,samsung,13490.0,4,64,0,256,6.4,0,HD,64,16.0,6000,other,Galaxy M32
+2211,samsung,14999.0,4,64,1,1024,6.5,0,HD,48,8.0,5000,Exynos,Galaxy A12
+2212,samsung,19990.0,6,128,0,256,6.59,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2213,samsung,30083.0,8,128,1,1024,6.4,0,HD,48,13.0,5000,Exynos,Galaxy A33
+2215,samsung,17990.0,4,128,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14
+2217,samsung,25999.0,8,128,1,1024,6.7,0,HD,64,32.0,7000,Exynos,Galaxy F62
+2219,samsung,16999.0,8,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2221,samsung,29990.0,8,128,1,1024,6.4,0,HD,48,13.0,5000,Exynos,Galaxy A33
+2223,samsung,14989.0,4,64,0,256,6.6,0,HD,50,13.0,5000,Exynos,a14 5g
+2224,samsung,9490.0,3,32,1,1024,6.515,0,HD,13,5.0,5000,Qualcomm Sanpdragon,Galaxy F02s
+2225,samsung,8299.0,3,32,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy A03s
+2226,samsung,14399.0,6,128,0,256,6.5,0,HD,50,16.0,5000,other,GALAXY M13 5G
+2227,samsung,13999.0,6,128,0,256,6.5,0,HD,50,16.0,5000,other,GALAXY M13 5G
+2229,samsung,7989.0,3,32,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy A03s
+2230,samsung,19900.0,4,32,1,256,5.7,0,HD,13,13.0,3300,Mediatek,Galaxy On Max
+2232,samsung,7299.0,2,32,1,1024,6.5,0,HD,8,5.0,5000,other,Galaxy A03 Core
+2233,samsung,22491.0,8,128,0,256,6.6,0,HD,50,8.0,6000,other,Galaxy M33 5G
+2235,samsung,11490.0,4,128,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy A04e
+2236,samsung,131990.0,12,256,0,256,6.8,0,HD,108,40.0,5000,other,Galaxy S22 Ultra 5G
+2237,samsung,10990.0,4,64,0,256,6.5,0,HD,13,5.0,5000,Qualcomm Sanpdragon,M02s
+2238,samsung,17999.0,4,128,1,1024,6.6,0,HD,50,13.0,5000,Exynos,Galaxy A14
+2239,samsung,13400.0,4,64,0,256,6.5,0,HD,50,16.0,5000,other,GALAXY M13 5G
+2240,samsung,15899.0,6,128,1,2048,6.7,0,HD,50,13.0,5000,Qualcomm Sanpdragon,Galaxy A05s
+2241,samsung,19990.0,6,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M33 5G
+2243,samsung,25999.0,6,128,1,1024,6.4,0,HD,48,13.0,5000,Exynos,Galaxy A33
+2244,samsung,14399.0,4,128,1,1024,6.72,0,HD,50,13.0,5000,other,Galaxy A05s
+2246,samsung,74999.0,8,128,0,256,6.5,0,HD,32,16.0,4500,other,Galaxy S20 FE 5G
+2247,samsung,12999.0,4,64,1,1024,6.5,0,HD,13,5.0,5000,Mediatek,Galaxy A03s
+2248,samsung,13000.0,4,64,0,256,6.5,0,HD,48,16.0,6000,other,Galaxy M12
+2249,samsung,32999.0,6,128,0,256,6.7,0,HD,108,16.0,5000,other,Galaxy M53 5G
+2250,samsung,17990.0,4,128,0,256,6.5,0,HD,50,5.0,5000,Exynos,Galaxy A04s
+2251,samsung,8790.0,3,32,0,256,6.5,0,HD,13,5.0,5000,Qualcomm Sanpdragon,M02s
+2252,samsung,23899.0,8,128,1,1024,6.6,0,HD,50,8.0,5000,Qualcomm Sanpdragon,a23
+2253,samsung,14999.0,4,128,1,1024,6.6,0,HD,50,8.0,5000,Exynos,Galaxy A13
+2254,samsung,23390.0,6,128,0,256,6.7,0,HD,108,16.0,5000,other,M53 5G
+2255,samsung,13999.0,4,128,1,512,6.515,0,HD,48,8.0,6000,Exynos,Galaxy F12
+2256,samsung,34599.0,8,128,0,256,6.7,0,HD,108,16.0,5000,other,Galaxy M53 5G
+2257,samsung,20999.0,8,128,1,1024,6.5,0,HD,48,13.0,5000,Mediatek,Galaxy M32 5G
+2258,samsung,25500.0,4,64,0,256,5.6,0,HD,16,16.0,3000,other,Galaxy A6
+2261,samsung,18900.0,4,64,0,256,6.4,0,HD,25,16.0,4000,Exynos,Galaxy A30s
+2264,samsung,11099.0,4,64,1,1024,6.5,0,HD,50,5.0,5000,Mediatek,Galaxy A04
+2265,samsung,11999.0,4,64,1,1024,6.5,0,HD,50,5.0,5000,Mediatek,Galaxy A04
+2266,samsung,12999.0,4,128,1,1024,6.5,0,HD,50,5.0,5000,Mediatek,Galaxy A04
+2268,samsung,16999.0,6,128,1,512,6.4,0,HD,48,20.0,5000,Mediatek,Galaxy A31
+2269,samsung,9999.0,3,32,0,256,6.5,0,HD,48,5.0,5000,other,Galaxy A03
+2270,samsung,86000.0,8,256,0,256,6.7,0,HD,64,10.0,4300,Exynos,Galaxy Note 20
+2272,samsung,24000.0,6,64,1,512,6.4,0,HD,25,25.0,4000,Exynos,Galaxy A50
+2273,samsung,21070.0,4,128,0,256,6.4,0,HD,48,32.0,4000,Exynos,Galaxy A50s
+2275,samsung,18399.0,8,128,1,1024,6.6,0,HD,50,8.0,5000,other,Galaxy A23
+2276,samsung,17999.0,4,64,1,512,6.5,0,HD,48,13.0,5000,Exynos,Galaxy A21s
+2277,samsung,17890.0,6,128,1,1024,6.6,0,HD,48,8.0,5000,Mediatek,Galaxy A22 5G
+2279,samsung,14999.0,4,64,1,512,6.4,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Galaxy M11
+2280,samsung,12190.0,4,128,0,256,6.6,0,HD,50,16.0,6000,other,Galaxy M14 5G
+2281,samsung,37999.0,8,128,1,1024,6.5,0,HD,64,32.0,4500,Qualcomm Sanpdragon,Galaxy A52s 5G
+2283,samsung,12999.0,3,32,1,512,6.4,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Galaxy M11
+2284,samsung,11499.0,4,64,0,256,6.5,0,HD,48,5.0,5000,other,Galaxy A03
+2287,samsung,14949.0,4,64,1,1024,6.6,0,HD,50,8.0,5000,Exynos,Galaxy A13
+2288,samsung,38999.0,6,128,0,256,6.5,0,HD,64,16.0,4500,other,A52s 5G
+2289,vivo,17990.0,8,256,0,256,6.78,0,HD,64,50.0,5000,Qualcomm Sanpdragon,V29e 5G
+2290,vivo,17990.0,12,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V29 Pro 5G
+2291,vivo,17990.0,8,128,0,256,6.78,0,HD,64,50.0,5000,Qualcomm Sanpdragon,V29e 5G
+2292,vivo,17990.0,12,256,0,256,6.78,0,HD,50,50.0,4600,other,V29 5G
+2293,vivo,17990.0,4,64,0,256,6.51,0,HD,8,5.0,5000,Mediatek,Y02t
+2294,vivo,17990.0,8,128,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 5G
+2296,vivo,17990.0,8,128,0,256,6.67,0,HD,64,16.0,4800,other,Y200 5G
+2297,vivo,17990.0,4,64,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2298,vivo,17990.0,4,128,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2302,vivo,17990.0,3,64,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2304,vivo,17990.0,4,128,1,1024,6.56,0,HD,50,8.0,5000,Mediatek,Y17s
+2305,vivo,17990.0,8,128,0,256,6.78,0,HD,50,50.0,4600,other,V29 5G
+2306,vivo,17990.0,4,64,0,256,6.51,0,HD,13,16.0,5000,other,Y16
+2307,vivo,17990.0,8,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V29 Pro 5G
+2310,vivo,17990.0,8,128,0,256,6.58,0,HD,50,16.0,5000,Mediatek,Y56 5G
+2311,vivo,17990.0,4,64,1,1024,6.56,0,HD,50,8.0,5000,Mediatek,Y17s
+2313,vivo,36999.0,12,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 5G
+2314,vivo,17999.0,8,128,0,256,6.58,0,HD,50,16.0,5000,Mediatek,Y56 5G
+2315,vivo,17999.0,8,128,1,1024,6.44,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 44W
+2316,vivo,9490.0,4,64,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2317,vivo,23999.0,8,128,0,256,6.38,0,HD,64,16.0,4500,Mediatek,Y100 5G
+2318,vivo,12499.0,3,64,0,256,6.51,0,HD,13,16.0,5000,other,Y21E
+2319,vivo,12999.0,6,128,0,256,6.64,0,HD,50,8.0,5000,Mediatek,Y27
+2320,vivo,29999.0,8,128,0,256,6.38,0,HD,64,16.0,4500,Mediatek,Y100 5G
+2321,vivo,15999.0,4,128,0,256,6.58,0,HD,50,16.0,5000,Mediatek,Y56 5G
+2323,vivo,14499.0,4,128,1,1024,6.44,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 44W
+2324,vivo,16999.0,8,128,0,256,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,Y35
+2325,vivo,37999.0,8,128,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 Pro 5G
+2328,vivo,42999.0,12,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 Pro 5G
+2329,vivo,39999.0,8,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 Pro 5G
+2330,vivo,14999.0,8,128,0,256,6.64,0,HD,50,16.0,5000,Qualcomm Sanpdragon,Y36
+2333,vivo,10851.0,3,32,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2334,vivo,15999.0,6,128,1,1024,6.44,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 44W
+2335,vivo,11999.0,4,64,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2337,vivo,21989.0,8,128,0,256,6.38,0,HD,64,16.0,4500,Mediatek,Y100 5G
+2338,vivo,11422.0,4,64,1,1024,6.55,0,HD,50,8.0,5000,Mediatek,Y22
+2339,vivo,26790.0,12,256,0,256,6.44,0,HD,64,50.0,4500,Mediatek,V25 5G
+2340,vivo,15499.0,6,128,1,1024,6.55,0,HD,50,8.0,5000,Mediatek,Y22
+2341,vivo,14999.0,6,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2342,vivo,19990.0,8,128,1,1024,6.44,0,HD,50,44.0,4050,other,Y75
+2343,vivo,8499.0,3,32,0,256,6.51,0,HD,8,16.0,5000,other,Y02
+2344,vivo,11580.0,4,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2345,vivo,12999.0,4,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2346,vivo,7799.0,2,32,0,256,6.22,0,HD,13,5.0,4030,other,Y1S
+2347,vivo,13498.0,4,128,1,1024,6.55,0,HD,50,8.0,5000,Mediatek,Y22
+2348,vivo,63999.0,12,256,0,256,6.78,0,HD,50,32.0,4810,Mediatek,X90
+2349,vivo,12295.0,4,128,1,1024,6.55,0,HD,50,8.0,5000,Mediatek,Y22
+2350,vivo,14999.0,6,128,1,1024,6.55,0,HD,50,8.0,5000,Mediatek,Y22
+2351,vivo,11948.0,4,64,1,1024,6.55,0,HD,50,8.0,5000,Mediatek,Y22
+2352,vivo,12490.0,6,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2353,vivo,59999.0,8,256,0,256,6.78,0,HD,50,32.0,4810,Mediatek,X90
+2354,vivo,12930.0,6,64,1,1024,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20T
+2355,vivo,8499.0,2,32,0,256,6.51,0,HD,8,5.0,5000,Mediatek,Y01
+2356,vivo,22990.0,8,128,1,1024,6.44,0,HD,50,44.0,4050,other,Y75
+2357,vivo,23999.0,8,256,0,256,6.38,0,HD,64,16.0,4500,Qualcomm Sanpdragon,Y100A
+2359,vivo,35999.0,12,256,0,256,6.44,0,HD,64,50.0,4500,Mediatek,V25 5G
+2360,vivo,21999.0,8,128,0,256,6.38,0,HD,64,16.0,4500,Qualcomm Sanpdragon,Y100A
+2361,vivo,18049.0,4,128,1,1024,6.44,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 44W
+2362,vivo,13690.0,4,128,1,1024,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,Y21T
+2365,vivo,27999.0,8,128,0,256,6.44,0,HD,64,50.0,4500,Mediatek,V25 5G
+2366,vivo,18999.0,6,128,1,1024,6.44,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 44W
+2368,vivo,41890.0,8,128,0,256,6.78,0,HD,50,16.0,4500,other,X80 5G
+2370,vivo,12469.0,4,64,0,256,6.51,0,HD,13,16.0,5000,other,Y21A
+2371,vivo,13999.0,4,64,1,256,6.22,0,HD,13,20.0,4030,Qualcomm Sanpdragon,Y95
+2372,vivo,28299.0,8,128,0,256,6.56,0,HD,64,32.0,4830,Mediatek,V25 Pro 5G
+2373,vivo,10143.0,3,64,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2374,vivo,10970.0,3,32,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y16
+2375,vivo,19990.0,8,128,1,1024,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 5G
+2376,vivo,16990.0,6,128,1,1024,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 5G
+2381,vivo,8689.0,3,32,1,256,6.1,0,HD,13,5.0,3260,Mediatek,Y81
+2382,vivo,12498.0,6,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2384,vivo,15990.0,4,128,1,1024,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 5G
+2386,vivo,37999.0,12,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 Pro 5G
+2387,vivo,53990.0,12,256,0,256,6.78,0,HD,50,32.0,4500,Qualcomm Sanpdragon,X70 Pro+
+2389,vivo,12423.0,6,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1x
+2390,vivo,10490.0,3,64,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y15c
+2391,vivo,12440.0,6,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2392,vivo,31470.0,8,128,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27
+2393,vivo,15480.0,4,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2394,vivo,14780.0,4,64,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2395,vivo,17990.0,3,64,0,256,6.51,0,HD,13,16.0,5000,other,Y21E
+2396,vivo,24999.0,8,128,0,256,6.44,0,HD,64,16.0,4700,Qualcomm Sanpdragon,T1 Pro 5G
+2397,vivo,23999.0,6,128,0,256,6.44,0,HD,64,16.0,4700,Qualcomm Sanpdragon,T1 Pro 5G
+2398,vivo,15490.0,8,128,1,1024,6.58,0,HD,64,16.0,5000,Mediatek,Y53s
+2399,vivo,79999.0,12,256,0,256,6.78,0,HD,50,32.0,4700,Qualcomm Sanpdragon,X80 Pro
+2400,vivo,35999.0,8,128,0,256,6.56,0,HD,64,32.0,4830,Mediatek,V25 Pro 5G
+2401,vivo,39999.0,12,256,0,256,6.56,0,HD,64,32.0,4830,Mediatek,V25 Pro 5G
+2403,vivo,11890.0,4,64,1,256,6.22,0,HD,13,20.0,4030,Qualcomm Sanpdragon,Y95
+2404,vivo,27990.0,8,128,0,256,6.44,0,HD,64,44.0,4000,Mediatek,V21 5G
+2405,vivo,17990.0,4,128,1,256,6.47,0,HD,13,8.0,5000,Mediatek,Y30
+2408,vivo,9499.0,3,32,1,256,6.22,0,HD,13,5.0,4030,Mediatek,Y1s
+2409,vivo,10349.0,3,32,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y15s
+2410,vivo,9990.0,2,32,1,256,6.22,0,HD,13,5.0,4030,Mediatek,Y91i
+2412,vivo,14499.0,6,128,0,256,6.58,0,HD,50,8.0,5000,Qualcomm Sanpdragon,T1X
+2413,vivo,63490.0,12,256,0,256,6.78,0,HD,50,32.0,4810,Mediatek,X90
+2414,vivo,54999.0,8,128,0,256,6.78,0,HD,50,32.0,4500,Mediatek,X80
+2415,vivo,11990.0,3,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y12G
+2417,vivo,38990.0,8,128,1,12,6.56,0,HD,108,50.0,4300,Mediatek,V23 Pro 5G
+2419,vivo,27990.0,8,256,0,256,6.56,0,HD,48,32.0,4200,Qualcomm Sanpdragon,X50
+2420,vivo,12990.0,3,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20A
+2421,vivo,26899.0,8,128,0,256,6.56,0,HD,48,32.0,4200,Qualcomm Sanpdragon,X50
+2422,vivo,10990.0,3,32,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y12G
+2423,vivo,45990.0,8,256,0,256,6.56,0,HD,50,32.0,4450,Mediatek,X70 Pro
+2424,vivo,9490.0,3,32,1,256,6.22,0,HD,13,5.0,4030,Mediatek,Y1s
+2425,vivo,15790.0,8,128,1,1024,6.58,0,HD,50,16.0,5000,Mediatek,Y33s
+2426,vivo,21199.0,8,128,1,1024,6.44,0,HD,48,32.0,4100,Qualcomm Sanpdragon,V20 SE
+2427,vivo,17990.0,8,128,1,1024,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,Y33T
+2430,vivo,9499.0,3,32,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y15c
+2432,vivo,10980.0,3,32,1,256,6.35,0,HD,13,8.0,5000,Qualcomm Sanpdragon,U10
+2437,vivo,13499.0,4,128,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y21
+2438,vivo,9490.0,2,32,1,1024,6.51,0,HD,13,5.0,5000,Mediatek,Y3s
+2439,vivo,39990.0,8,128,0,256,6.56,0,HD,48,32.0,4200,Qualcomm Sanpdragon,X50
+2443,vivo,15990.0,4,128,1,1024,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,T1 5G
+2445,vivo,30990.0,8,256,0,256,6.44,0,HD,64,44.0,4000,Mediatek,V21 5G
+2446,vivo,16990.0,4,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20
+2447,vivo,27990.0,8,128,0,256,6.44,0,HD,64,44.0,4000,Mediatek,V21 5G
+2450,vivo,8249.0,2,32,1,256,6.22,0,HD,13,5.0,4030,Mediatek,Y91i
+2451,vivo,10990.0,3,32,1,256,6.35,0,HD,13,8.0,5000,Qualcomm Sanpdragon,U10
+2452,vivo,24990.0,8,128,1,1024,6.44,0,HD,64,32.0,4000,Mediatek,V21e
+2454,vivo,38990.0,8,128,0,256,6.56,0,HD,108,50.0,4300,Mediatek,V23 Pro 5G
+2455,vivo,43990.0,12,256,0,256,6.56,0,HD,108,50.0,4300,Mediatek,V23 Pro 5G
+2456,vivo,20990.0,8,128,1,256,6.38,0,HD,48,32.0,4500,Qualcomm Sanpdragon,S1 Pro
+2458,vivo,22990.0,8,128,1,1024,6.58,0,HD,50,16.0,5000,Qualcomm Sanpdragon,Y33T
+2459,vivo,43990.0,8,128,0,256,6.78,0,HD,50,16.0,4500,other,X80 5G
+2462,vivo,12490.0,4,64,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y21G
+2463,vivo,11990.0,4,64,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y21G
+2465,vivo,38990.0,12,256,0,256,6.78,0,HD,50,50.0,4600,Mediatek,V27 5G
+2466,vivo,16990.0,6,128,1,256,6.47,0,HD,13,8.0,5000,Mediatek,Y30
+2468,vivo,59999.0,12,256,0,256,6.78,0,HD,50,32.0,4500,Mediatek,X80
+2470,vivo,9137.0,3,32,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y15s
+2471,vivo,19990.0,6,64,0,256,6.38,0,HD,48,32.0,4500,Qualcomm Sanpdragon,Z1x
+2474,vivo,24990.0,8,128,0,256,6.38,0,HD,48,32.0,4500,Qualcomm Sanpdragon,Z1x
+2475,vivo,34990.0,8,128,1,256,6.39,0,HD,48,32.0,3700,Qualcomm Sanpdragon,V15 Pro
+2476,vivo,34990.0,12,256,0,256,6.44,0,HD,64,50.0,4200,Mediatek,V23 5G
+2477,vivo,12999.0,8,128,1,256,6.44,0,HD,48,32.0,4500,Qualcomm Sanpdragon,V17
+2478,vivo,32990.0,6,128,1,256,6.39,0,HD,48,32.0,3700,Qualcomm Sanpdragon,V15 Pro
+2479,vivo,12990.0,4,64,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y20G
+2480,vivo,22499.0,8,128,0,256,6.44,0,HD,50,16.0,4050,other,V23e
+2481,vivo,49990.0,8,256,0,256,6.56,0,HD,50,32.0,4450,Mediatek,X70 Pro
+2482,vivo,24990.0,8,128,1,1024,6.44,0,HD,64,44.0,4000,Qualcomm Sanpdragon,V20
+2483,vivo,46990.0,8,128,0,256,6.56,0,HD,50,32.0,4450,Mediatek,X70 Pro
+2486,vivo,17990.0,4,128,1,256,6.47,0,HD,13,8.0,5000,Mediatek,Y30
+2487,vivo,17990.0,8,128,1,256,6.38,0,HD,48,32.0,4500,Qualcomm Sanpdragon,S1 Pro
+2488,vivo,11490.0,3,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20i
+2489,vivo,16999.0,6,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20
+2490,vivo,14990.0,6,128,0,256,6.51,0,HD,13,16.0,5000,other,Y20G
+2492,vivo,14999.0,4,128,1,256,6.38,0,HD,16,32.0,4500,Mediatek,S1
+2493,vivo,32990.0,8,128,0,256,6.44,0,HD,64,44.0,4000,Mediatek,V21 5G
+2494,vivo,29990.0,8,128,0,256,6.44,0,HD,64,50.0,4200,Mediatek,V23 5G
+2501,vivo,23990.0,8,128,0,256,6.44,0,HD,64,16.0,4500,other,V25
+2503,vivo,18950.0,8,128,1,256,6.38,0,HD,48,32.0,4500,Qualcomm Sanpdragon,S1 Pro
+2504,vivo,32990.0,6,128,1,256,6.39,0,HD,48,32.0,3700,Qualcomm Sanpdragon,V15 Pro
+2505,vivo,14999.0,3,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20i
+2506,vivo,9990.0,3,32,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y12s
+2508,vivo,26990.0,8,256,1,512,6.44,0,HD,48,32.0,4500,Qualcomm Sanpdragon,V19
+2509,vivo,21789.0,8,128,1,1024,6.38,0,HD,64,16.0,4500,Qualcomm Sanpdragon,100A
+2510,vivo,30990.0,8,128,1,512,6.44,0,HD,48,32.0,4500,Qualcomm Sanpdragon,V19
+2512,vivo,34990.0,8,256,1,512,6.44,0,HD,48,32.0,4500,Qualcomm Sanpdragon,V19
+2513,vivo,21990.0,8,128,1,1024,6.58,0,HD,50,16.0,5000,Mediatek,Y75 5G
+2515,vivo,48990.0,12,256,0,256,6.56,0,HD,48,32.0,4200,Qualcomm Sanpdragon,X60 Pro
+2516,vivo,43999.0,12,256,0,256,6.56,0,HD,48,32.0,4200,Qualcomm Sanpdragon,X60 Pro
+2517,vivo,16140.0,4,128,1,256,6.38,0,HD,16,32.0,4500,Mediatek,S1
+2518,vivo,14990.0,6,128,1,1024,6.51,0,HD,13,8.0,5000,Mediatek,Y20G
+2520,vivo,14990.0,3,32,1,256,5.5,0,HD,13,16.0,3000,other,Y69
+2521,vivo,16490.0,6,128,1,1024,6.58,0,HD,48,16.0,5000,Qualcomm Sanpdragon,Y31
+2522,vivo,16990.0,6,64,1,256,6.38,0,HD,16,32.0,4500,Mediatek,S1
+2525,vivo,13990.0,4,64,1,256,6.35,0,HD,13,8.0,5000,Qualcomm Sanpdragon,U10
+2526,vivo,26990.0,6,64,1,256,6.53,0,HD,12,32.0,4000,Mediatek,V15
+2527,vivo,15490.0,3,64,1,256,6.51,0,HD,13,8.0,5000,Qualcomm Sanpdragon,Y20A 2021
+2529,vivo,28990.0,8,256,1,1024,6.44,0,HD,64,44.0,4000,Qualcomm Sanpdragon,V20
+2530,vivo,15148.0,4,128,0,256,6.386,0,HD,48,32.0,4500,other,Z1x
+2531,vivo,36990.0,6,128,1,256,6.28,0,HD,12,12.0,3200,Qualcomm Sanpdragon,X21
+2532,vivo,19990.0,4,32,1,256,6.3,0,HD,16,16.0,3260,Qualcomm Sanpdragon,V9 Youth
+2533,vivo,9999.0,3,64,1,256,6.35,0,HD,13,8.0,5000,Qualcomm Sanpdragon,U10
+2534,vivo,16990.0,4,64,1,256,6.22,0,HD,13,8.0,3260,Mediatek,Y83 Pro
+2535,vivo,10900.0,4,32,1,256,6.22,0,HD,13,8.0,4030,Mediatek,Y93
+2536,vivo,24990.0,6,64,1,256,6.3,0,HD,16,25.0,3315,Mediatek,V11
+2537,vivo,24990.0,8,128,1,1024,6.44,0,HD,64,44.0,4000,Qualcomm Sanpdragon,V20 2021
+2538,vivo,13990.0,3,64,1,256,6.35,0,HD,13,8.0,5000,Mediatek,Y12
+2539,vivo,8490.0,3,32,1,256,6.22,0,HD,13,5.0,4030,Mediatek,Y91i
+2540,vivo,30990.0,8,256,1,1024,6.44,0,HD,64,44.0,4000,Qualcomm Sanpdragon,V20 2021
+2542,vivo,27990.0,8,128,1,1024,6.44,0,HD,64,44.0,4000,Qualcomm Sanpdragon,V20 2021
+2543,vivo,10990.0,3,32,0,256,6.51,0,HD,13,16.0,5000,other,y15s
+2544,vivo,10990.0,3,32,1,256,6.22,0,HD,13,8.0,4030,Qualcomm Sanpdragon,Y91
+2545,vivo,23990.0,4,64,1,256,6.3,0,HD,16,24.0,3260,Qualcomm Sanpdragon,V9
+2547,vivo,19990.0,8,128,1,256,6.53,0,HD,13,16.0,5000,Qualcomm Sanpdragon,Y50
+2549,vivo,19990.0,8,128,0,256,6.58,0,HD,48,8.0,5000,Qualcomm Sanpdragon,Y72 5G
+2551,vivo,9990.0,3,32,0,256,6.35,0,HD,13,8.0,5000,other,Y11
+2552,vivo,34499.0,8,128,0,256,6.56,0,HD,48,32.0,4300,Qualcomm Sanpdragon,X60
+2555,vivo,27990.0,8,128,0,256,6.44,0,HD,48,32.0,4100,Qualcomm Sanpdragon,V17Pro
+2556,vivo,28990.0,6,64,1,256,6.41,0,HD,12,25.0,3400,Qualcomm Sanpdragon,V11 Pro
+2557,vivo,22221.0,4,64,1,256,5.99,0,HD,16,24.0,3225,Qualcomm Sanpdragon,V7+
+2558,vivo,20990.0,6,128,1,256,6.53,0,HD,16,32.0,5000,Qualcomm Sanpdragon,Z1Pro
+2559,vivo,27990.0,8,256,1,1024,6.44,0,HD,64,44.0,4000,Qualcomm Sanpdragon,V20
+2560,vivo,17990.0,6,64,1,256,6.53,0,HD,16,32.0,5000,Qualcomm Sanpdragon,Z1Pro
+2561,vivo,15990.0,4,64,1,256,6.53,0,HD,16,32.0,5000,Qualcomm Sanpdragon,Z1Pro
+2562,vivo,17999.0,6,128,0,256,6.51,0,HD,13,16.0,5000,other,Y20G
+2563,vivo,34990.0,8,128,0,256,6.56,0,HD,48,32.0,4300,Qualcomm Sanpdragon,X60
+2564,vivo,46990.0,12,256,0,256,6.56,0,HD,48,32.0,4300,Qualcomm Sanpdragon,X60
+2565,vivo,18490.0,8,128,1,1024,6.58,0,HD,48,16.0,5000,Qualcomm Sanpdragon,Y51A
+2566,vivo,17990.0,8,128,1,1024,6.58,0,HD,48,16.0,5000,Qualcomm Sanpdragon,Y51A
+2567,vivo,16990.0,6,128,1,1024,6.58,0,HD,48,16.0,5000,Qualcomm Sanpdragon,Y51A
+2569,vivo,41999.0,8,256,0,256,6.56,0,HD,48,32.0,4315,Qualcomm Sanpdragon,X50 Pro
+2570,vivo,64690.0,12,256,0,256,6.56,0,HD,50,32.0,4200,Qualcomm Sanpdragon,X60 Pro+
+2571,vivo,13490.0,4,64,1,256,6.51,0,HD,13,8.0,5000,Mediatek,Y20G 2021
+2572,vivo,12890.0,4,64,1,256,6.22,0,HD,13,8.0,3260,Mediatek,Y83 Pro
+2573,vivo,8100.0,2,16,1,256,5.0,0,HD,8,5.0,2500,Qualcomm Sanpdragon,Y53
+2576,vivo,17990.0,4,64,1,256,6.35,0,HD,13,16.0,5000,Mediatek,Y15
+2578,vivo,17990.0,4,64,1,256,6.53,0,HD,16,32.0,5000,Qualcomm Sanpdragon,Z1Pro

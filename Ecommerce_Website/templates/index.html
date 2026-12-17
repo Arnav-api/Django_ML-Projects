@@ -1,0 +1,161 @@
+{% load static %}
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <title>Synaptic Gate</title>
+
+  <style>
+    .hover-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-card:hover {
+      transform: translateY(-10px) scale(1.03);
+      box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.2);
+    }
+    .hero-section {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://images.unsplash.com/photo-1581091215367-7d89c8f8b7c6') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    .hero-section p {
+      font-size: 1.2rem;
+      margin: 20px 0;
+    }
+    footer {
+      background-color: black;
+      color: white;
+      text-transform: uppercase;
+      padding: 30px;
+      text-align: center;
+    }
+    footer hr {
+      border-top: 1px solid white;
+      width: 60%;
+      margin: 20px auto;
+    }
+  </style>
+</head>
+
+<body class="bg-light text-dark">
+
+
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-fYemZEQ2BngfH1Wps3QlfazgohNpIsphTA" width="60" height="60" class="me-2">
+      <span class="fw-bold fs-3">Synaptic Gate</span>
+      <span class="fs-6 ms-2">- Doorway to Experience Deep Learning</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="/image_processing">Damage Detection</a></li>
+        <li class="nav-item"><a class="nav-link" href="/ecommerce">E-Commerce Website</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero-section" id="home">
+  <h1>WELCOME TO THE HUB OF DEEP LEARNING</h1>
+  <p>This is a simple effort to reduce human effort by building end-to-end usable products.</p>
+  <p>The page provides object identification, condition judgement, and product listing on an E-Commerce Website built by us.</p>
+  <a href="/image_processing" class="btn btn-primary btn-lg">Try Damage Detection</a>
+</section>
+
+
+<section class="container my-5 text-center">
+  <h2 class="mb-4">How It Works</h2>
+  <div class="row">
+    <div class="col-md-3"><img src="data:image/png;base64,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" width="80"><p>Upload Product Image</p></div>
+    <div class="col-md-3"><img src="data:image/jpeg;base64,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" width="150"><p>CNN Classifies Category</p></div>
+   <div class="col-md-3">
+    <img src="https://yolov8.org/wp-content/uploads/2024/01/What-is-YOLOv8-1.webp" width="140">
+    <p>YOLO Detects Damage</p>
+</div> <div class="col-md-3"><img src="data:image/png;base64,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" width="120"><p>List in E-Commerce</p></div>
+  </div>
+</section>
+
+<section class="container my-5">
+  <h2 class="text-center mb-4">Our Models</h2>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4">
+      <div class="card h-100 shadow-lg border-0 hover-card">
+        <div class="card-body p-4">
+          <h4 class="fw-bold">Convulation Neural Network</h4>
+          <p>Upload an image to classify objects into predefined categories using CNN deep learning Algorithm.</p>
+          <a href="https://www.tensorflow.org/tutorials/images/cnn" class="btn btn-primary">View Documentation</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-lg border-0 hover-card">
+        <div class="card-body p-4">
+          <h4 class="fw-bold">YOLO v8</h4>
+          <p>Detect and localize damage in objects using YOLOv3 for accurate analysis.</p>
+          <a href="https://docs.ultralytics.com/models/yolov4/" class="btn btn-primary">View Documentation</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="container my-5">
+  <h2 class="text-center mb-3">Sample Predictions</h2>
+  <div class="row g-3 text-center">
+    <div class="col-md-4">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Lykan_HyperSport.jpg/960px-Lykan_HyperSport.jpg" 
+           class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-4">
+      <img src="{% static 'images/image4.png' %}" 
+           class="img-fluid rounded shadow">
+    </div>
+    <div class="col-md-4">
+      <img src="{% static 'images/image3.png' %}" 
+           class="img-fluid rounded shadow">
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  <h3><strong>ABOUT THIS PROJECT</strong></h3>
+  <p style="max-width: 800px; margin: auto;">
+    THIS PROJECT USES A CONVOLUTIONAL NEURAL NETWORK (CNN) FOR OBJECT CLASSIFICATION, YOLOV3 FOR DAMAGE DETECTION AND LOCALIZATION, AND AN INTEGRATED DJANGO-POWERED E-COMMERCE PLATFORM FOR PRODUCT LISTING. BUILT WITH PYTHON, TENSORFLOW, BOOTSTRAP, AND DEPLOYED USING DJANGO.
+  </p>
+  <p style="max-width: 800px; margin: 20px auto 0;">
+    THIS PROJECT USES : <br>1. DEEP LEARNING TO CLASSIFY OBJECTS INTO CATEGORIES USING CNN.<br> 
+    2. YOLOV3 FOR DAMAGE DETECTION AND LOCALIZATION TO HELP IN PRODUCT SELECTION.
+  </p>
+  <hr>
+  <p>&copy; 2025 SYNAPTIC GATE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

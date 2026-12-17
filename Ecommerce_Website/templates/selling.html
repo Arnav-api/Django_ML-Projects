@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell Phone - ProShop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- 🔷 ONNX Runtime Web for Client-Side Inference -->
+    <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+
+    <style>
+        body {
+            background: #f5f5f5;
+        }
+        .form-card {
+            max-width: 600px;
+            margin: 60px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+        }
+        .section-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #495057;
+            margin-top: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- 🔷 NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+    <a class="navbar-brand fw-bold" href="{% url 'App:home' %}">ProShop</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="{% url 'App:ecommerce' %}">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="{% url 'App:selling' %}">Sell Device</a></li>
+            <li class="nav-item"><a class="nav-link" href="{% url 'App:categories' %}">Categories</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- 🔷 SUCCESS MESSAGE -->
+{% if success %}    
+<div class="alert alert-success text-center m-4">
+    Your device has been submitted successfully!
+</div>
+{% endif %}
+
+<!-- 🔷 SELL PRODUCT FORM -->
+<div class="form-card">
+    <h2 class="text-center mb-4 fw-bold">Sell Your Phone</h2>
+
+    <!-- FORM STARTS -->
+    <form method="POST" action="{% url 'App:selling' %}" enctype="multipart/form-data">
+    {% csrf_token %}
+
+        <div class="section-title">Contact Information</div>
+
+        <!-- Seller Name -->
+        <div class="mb-3">
+            <label class="form-label">Seller Name</label>
+            <input type="text" class="form-control" name="seller_name" placeholder="Enter your name" required>
+        </div>
+
+        <!-- Mobile Number with Country Code Toggle -->
+        <div class="mb-3">
+            <label class="form-label">Mobile Number</label>
+            <div class="input-group">
+                <select class="form-select flex-shrink-1" style="max-width: 120px;" name="country_code" required>
+                    <option value="+91" selected>+91 (IN)</option>
+                    <option value="+1">+1 (USA)</option>
+                    <option value="+44">+44 (UK)</option>
+                    <option value="+61">+61 (AUS)</option>
+                    <option value="other">Other</option>
+                </select>
+                <input type="tel" class="form-control" name="mobile" placeholder="Enter phone number" required>
+            </div>
+            <small class="text-muted">Your number will only be shared with interested buyers.</small>
+        </div>
+
+        <div class="section-title">Device Details</div>
+        
+        <!-- Brand -->
+        <div class="mb-3">
+            <label class="form-label">Brand</label>
+            <select class="form-select" name="phone_brand" id="brandSelect" required>
+                <option value="">Select Brand</option>
+                <!-- Filled via JS -->
+                <option value="Other" class="fw-bold text-primary">Other (Type Manually)</option>
+            </select>
+            <!-- Hidden input for custom brand -->
+            <input type="text" class="form-control mt-2" name="custom_brand" id="customBrandInput" placeholder="Enter custom brand" style="display: none;">
+        </div>
+        
+        <!-- Model -->
+        <div class="mb-3">
+            <label class="form-label">Model</label>
+            <select class="form-select" name="phone_model" id="modelSelect" required disabled>
+                <option value="">Select Model</option>
+                <!-- Filled via JS -->
+            </select>
+            <!-- Hidden input for custom model -->
+            <input type="text" class="form-control mt-2" name="custom_model" id="customModelInput" placeholder="Enter custom model" style="display: none;">
+        </div>
+
+        <!-- Storage & Battery Health -->
+        <div class="row">
+            <div class="col-6 mb-3">
+                <label class="form-label">Storage</label>
+                <select class="form-select" name="phone_storage" required>
+                    <option value="">Select</option>
+                    <option value="64GB">64GB</option>
+                    <option value="128GB">128GB</option>
+                    <option value="256GB">256GB</option>
+                    <option value="512GB+">512GB+</option>
+                </select>
+            </div>
+            <div class="col-6 mb-3">
+                <label class="form-label">Battery Health (%)</label>
+                <input type="number" class="form-control" name="battery_health" placeholder="e.g., 90" min="1" max="100" required>
+            </div>
+        </div>
+
+        <!-- Condition -->
+        <div class="mb-3">
+            <label class="form-label">Condition</label>
+            <select class="form-select" name="condition" required>
+                <option value="">Select Condition</option>
+                <option>Brand New</option>
+                <option>Like New</option>
+                <option>Good</option>
+                <option>Used</option>
+                <option>Needs Repair</option>
+            </select>
+        </div>
+
+        <!-- Description -->
+        <div class="mb-3">
+            <label class="form-label">Product Description</label>
+            <textarea class="form-control" name="description" rows="4" placeholder="Mention any scratches, warranty status, or included accessories..."></textarea>
+        </div>
+
+        <div class="section-title">Pricing & Media</div>
+
+        <!-- Price -->
+        <div class="mb-3">
+            <label class="form-label">Price (₹)</label>
+            <input type="number" class="form-control" name="price" id="userPrice" placeholder="Enter price" required>
+            <small id="priceHint" class="text-muted fw-semibold" style="display: none;">Suggested second-hand market price: ₹<span id="suggestedPrice"></span></small>
+        </div>
+
+        <!-- File Upload with Interactive AI Check -->
+        <div class="mb-3">
+            <label class="form-label">Upload Product Image</label>
+            <input type="file" class="form-control" name="images" accept="image/*" required id="imageUpload">
+            <small class="text-muted">Upload a clear image. Our AI will verify the device instantly.</small>
+        </div>
+
+        <!-- 🔷 Interactive AI Preview Container -->
+        <div id="preview-container" class="mt-3 text-center" style="display: none;">
+            <p class="text-muted fw-bold mb-1" id="status-text">Loading AI Model...</p>
+            <canvas id="previewCanvas" class="img-fluid border rounded" style="max-width: 100%;"></canvas>
+        </div>
+
+        <!-- Submit (Disabled by default until AI verification passes) -->
+        <button type="submit" class="btn btn-dark w-100 mt-4 py-2 fs-5" id="submitBtn" disabled>Submit Device</button>
+
+    </form>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-4 mt-5">
+    <p class="mb-0">© 2026 ProShop — All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- 🔷 Dynamic Dropdown & Pricing Logic -->
+<script>
+    const mobileDatabase = JSON.parse('{{ mobile_db|escapejs }}');
+    
+    const brandSelect = document.getElementById('brandSelect');
+    const customBrandInput = document.getElementById('customBrandInput');
+    
+    const modelSelect = document.getElementById('modelSelect');
+    const customModelInput = document.getElementById('customModelInput');
+    
+    const priceHint = document.getElementById('priceHint');
+    const suggestedPriceSpan = document.getElementById('suggestedPrice');
+
+    // 1. Populate Brand Dropdown (keep "Other" at the bottom)
+    const otherOption = brandSelect.querySelector('option[value="Other"]');
+    brandSelect.removeChild(otherOption); 
+    
+    for (const brand in mobileDatabase) {
+        let option = document.createElement('option');
+        option.value = brand;
+        option.textContent = brand;
+        brandSelect.appendChild(option);
+    }
+    brandSelect.appendChild(otherOption); // Add "Other" back at the end
+
+    // 2. Listen for Brand Change
+    brandSelect.addEventListener('change', function() {
+        const selectedBrand = this.value;
+        
+        // Reset everything
+        modelSelect.innerHTML = '<option value="">Select Model</option>';
+        priceHint.style.display = 'none';
+        
+        if (selectedBrand === "Other") {
+            // Show custom text inputs
+            customBrandInput.style.display = 'block';
+            customBrandInput.required = true;
+            
+            modelSelect.style.display = 'none';
+            modelSelect.required = false;
+            
+            customModelInput.style.display = 'block';
+            customModelInput.required = true;
+        } else {
+            // Hide custom text inputs
+            customBrandInput.style.display = 'none';
+            customBrandInput.required = false;
+            
+            modelSelect.style.display = 'block';
+            modelSelect.required = true;
+            modelSelect.disabled = false;
+            
+            customModelInput.style.display = 'none';
+            customModelInput.required = false;
+
+            // Populate models for the selected brand
+            if (mobileDatabase[selectedBrand]) {
+                const models = mobileDatabase[selectedBrand];
+                for (const model in models) {
+                    let option = document.createElement('option');
+                    option.value = model;
+                    option.textContent = model;
+                    modelSelect.appendChild(option);
+                }
+                // Add "Other" to models as well
+                let customModelOption = document.createElement('option');
+                customModelOption.value = "Other";
+                customModelOption.textContent = "Other (Type Manually)";
+                customModelOption.className = "fw-bold text-primary";
+                modelSelect.appendChild(customModelOption);
+            }
+        }
+    });
+
+    // 3. Listen for Model Change to show adjusted second-hand suggested price (Retail / 2)
+    modelSelect.addEventListener('change', function() {
+        const selectedBrand = brandSelect.value;
+        const selectedModel = this.value;
+
+        if (selectedModel === "Other") {
+            customModelInput.style.display = 'block';
+            customModelInput.required = true;
+            priceHint.style.display = 'none';
+            // Force brand select to "Other" so the backend catches it correctly
+            brandSelect.value = "Other";
+            customBrandInput.style.display = 'block';
+            customBrandInput.value = selectedBrand;
+            modelSelect.style.display = 'none';
+        } else if (selectedBrand && selectedModel && mobileDatabase[selectedBrand][selectedModel]) {
+            const secondHandPrice = Math.round(mobileDatabase[selectedBrand][selectedModel] / 2);
+            suggestedPriceSpan.textContent = secondHandPrice.toLocaleString('en-IN');
+            priceHint.style.display = 'block';
+        } else {
+            priceHint.style.display = 'none';
+        }
+    });
+</script>
+
+<!-- 🔷 AI Detection Logic -->
+<script>
+    // Ensure this path exactly matches your static directory setup
+    const MODEL_PATH = '/static/models/last_mobiledetection.onnx'; 
+    
+    const fileInput = document.getElementById('imageUpload');
+    const submitBtn = document.getElementById('submitBtn');
+    const previewContainer = document.getElementById('preview-container');
+    const previewCanvas = document.getElementById('previewCanvas');
+    const statusText = document.getElementById('status-text');
+    const ctx = previewCanvas.getContext('2d');
+
+    let session = null;
+
+    // Load the ONNX model automatically in the background
+    window.addEventListener('DOMContentLoaded', async () => {
+        try {
+            session = await ort.InferenceSession.create(MODEL_PATH, { executionProviders: ['wasm'] });
+            console.log('ONNX Model loaded successfully.');
+        } catch (e) {
+            console.error('Failed to load ONNX model:', e);
+        }
+    });
+
+    fileInput.addEventListener('change', async (event) => {
+        const file = event.target.files[0];
+        if (!file) {
+            previewContainer.style.display = 'none';
+            submitBtn.disabled = true;
+            return;
+        }
+
+        if (!session) {
+            alert("AI Model is still loading. Please try again in a few seconds.");
+            return;
+        }
+
+        // Lock UI during processing
+        submitBtn.disabled = true;
+        previewContainer.style.display = 'block';
+        statusText.innerText = "Analyzing image for mobile phone...";
+        statusText.className = "text-warning fw-bold mb-2";
+
+        const img = new Image();
+        img.src = URL.createObjectURL(file);
+        
+        img.onload = async () => {
+            // YOLOv8 uses 640x640 resolution
+            const targetSize = 640;
+            previewCanvas.width = targetSize;
+            previewCanvas.height = targetSize;
+            
+            // Draw image to canvas
+            ctx.drawImage(img, 0, 0, targetSize, targetSize);
+
+            // 1. Convert Image to Float32 Tensor
+            const imgData = ctx.getImageData(0, 0, targetSize, targetSize).data;
+            const red = [], green = [], blue = [];
+            
+            for (let i = 0; i < imgData.length; i += 4) {
+                red.push(imgData[i] / 255.0);
+                green.push(imgData[i+1] / 255.0);
+                blue.push(imgData[i+2] / 255.0);
+            }
+            
+            const float32Data = new Float32Array([...red, ...green, ...blue]);
+            const tensor = new ort.Tensor('float32', float32Data, [1, 3, targetSize, targetSize]);
+
+            // 2. Run the ONNX Session
+            try {
+                const results = await session.run({ images: tensor });
+                const output = results[session.outputNames[0]].data; 
+                
+                // 3. Process the output (YOLOv8 outputs a [1, 5, 8400] array for single class)
+                let maxConf = 0;
+                let bestBox = null;
+
+                for (let i = 0; i < 8400; i++) {
+                    const conf = output[4 * 8400 + i]; // Confidence score
+                    if (conf > maxConf && conf > 0.25) { // 25% confidence threshold
+                        maxConf = conf;
+                        const xc = output[0 * 8400 + i];
+                        const yc = output[1 * 8400 + i];
+                        const w = output[2 * 8400 + i];
+                        const h = output[3 * 8400 + i];
+                        bestBox = { x: xc - w/2, y: yc - h/2, w, h };
+                    }
+                }
+
+                // 4. Update the Canvas & Submit Button
+                if (bestBox) {
+                    ctx.strokeStyle = "#198754"; // Success Green
+                    ctx.lineWidth = 4;
+                    ctx.strokeRect(bestBox.x, bestBox.y, bestBox.w, bestBox.h);
+                    
+                    // Draw Label Background
+                    ctx.fillStyle = "#198754";
+                    ctx.fillRect(bestBox.x, bestBox.y - 25, 120, 25);
+
+                    // Draw Label Text
+                    ctx.fillStyle = "#FFFFFF";
+                    ctx.font = "bold 16px Arial";
+                    ctx.fillText(`Phone: ${Math.round(maxConf * 100)}%`, bestBox.x + 5, bestBox.y - 8);
+
+                    statusText.innerText = "Mobile phone verified! You can now submit.";
+                    statusText.className = "text-success fw-bold mb-2";
+                    submitBtn.disabled = false; // Unlock submission
+                } else {
+                    statusText.innerText = "No mobile phone detected. Please upload a clearer image.";
+                    statusText.className = "text-danger fw-bold mb-2";
+                    submitBtn.disabled = true; // Keep locked
+                }
+
+            } catch (err) {
+                console.error("Inference error: ", err);
+                statusText.innerText = "Error analyzing image. Please try again.";
+                statusText.className = "text-danger fw-bold mb-2";
+            }
+        };
+    });
+</script>
+
+</body>
+</html>
