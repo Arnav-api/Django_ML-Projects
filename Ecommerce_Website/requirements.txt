@@ -1,7 +1,0 @@
-Django>=4.2
-gunicorn
-ultralytics
-opencv-python-headless
-numpy
-Pillow
-
