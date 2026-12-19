@@ -42,8 +42,8 @@ flowchart LR
 ## 📊 Model Performance
 | Task | Model | Dataset | Metric |
 |------|-------|---------|--------|
-| Damage Detection | `YOLOv8l` | 12,500 images | **93% mAP@0.5** |
-| Damage Classification | `YOLOv8m` | 15,900 images | **0.98352% mAP@0.5** |
+| Damage Detection | `YOLOv8l` | 12,500 images | **93.2% mAP@0.5** |
+| Damage Classification | `YOLOv8m` | 15,900 images | **98.352% mAP@0.5** |
 
 <details>
 <summary><b>⚙️ Production Deployment Stack (Click to expand)</b></summary>
