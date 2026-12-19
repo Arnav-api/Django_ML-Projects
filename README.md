@@ -21,7 +21,7 @@ A blend of ML with Django
 <!-- Drop a 5–10s GIF at docs/demo.gif and link your Unlisted YouTube / Loom video below -->
 <!-- ![ProShop YOLOv8 Demo](docs/demo.gif) -->
 
-**[▶️ Watch full walkthrough](YOUR_YOUTUBE_OR_LOOM_LINK)**
+**[▶️ Watch full walkthrough](https://drive.google.com/file/d/1mxvD5X34D4EmqC5sRDFO6ic-EdG0JXg5/view?usp=sharing)**
 
 ---
 
