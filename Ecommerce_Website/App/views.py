@@ -113,8 +113,12 @@ def selling(request):
             description=request.POST.get("description"),
             original_image=request.FILES["images"]
         )
-
+        from .tasks import run_phone_detection_task
+# ... inside POST after UserProduct.objects.create(...)
+        run_phone_detection_task.delay(product.id)
         return redirect(f"/detection/?id={product.id}")
+
+
 
     # 🔹 4. Render the page for GET requests
     return render(request, "selling.html", {
@@ -211,93 +215,41 @@ from django.conf import settings
 from .models import UserProduct
 
 def detection(request):
-    import os
-    import uuid
-    import cv2
-    from ultralytics import YOLO
-    from django.conf import settings
-    from django.shortcuts import render
-    from .models import UserProduct
-
     product_id = request.GET.get("id")
     if not product_id:
         return render(request, "detection.html", {"error": "Invalid product ID"})
 
     product = UserProduct.objects.get(id=product_id)
 
-    # 🔹 Handle User Confirmation for Unidentified Objects
     if request.method == "POST" and request.POST.get("confirm_unidentified") == "true":
         product.detection_status = "unidentified"
-        product.save()
+        product.save(update_fields=["detection_status"])
         return render(request, "detection.html", {
             "detected_image": product.original_image.url,
             "status": product.detection_status,
             "message": "Product tagged as unidentified. Damage detection skipped."
         })
 
-    img_path = product.original_image.path
-    img = cv2.imread(img_path)
+    if product.detection_status == "undetected":
+        return render(request, "detection.html", {
+            "processing": True,
+            "product_id": product.id,
+            "original_image": product.original_image.url,
+            "status": "processing",
+        })
 
-    # 🔹 Stage 1: Mobile Phone Detection
-    mobile_model_path = os.path.join(settings.BASE_DIR, "models", "last_mobiledetection.onnx")
-    
-    # Fallback in case you haven't moved the ONNX file yet
-    if not os.path.exists(mobile_model_path):
-        mobile_model_path = os.path.join(settings.BASE_DIR, "models", "last_mobiledetection.pt")
-        
-    mobile_model = YOLO(mobile_model_path, task="detect")
-    mobile_results = mobile_model.predict(img_path, conf=0.25, save=False)
-    
-    phone_detected = False
-    if mobile_results[0].boxes is not None and len(mobile_results[0].boxes) > 0:
-        phone_detected = True
-
-    # Pause and render interactive prompt if no phone is found
-    if not phone_detected:
+    if product.detection_status == "unidentified":
         return render(request, "detection.html", {
             "require_confirmation": True,
             "product_id": product.id,
-            "original_image": product.original_image.url
+            "original_image": product.original_image.url,
+            "status": "unidentified",
         })
 
-    # 🔹 Stage 2: Damage Detection (Only runs if Stage 1 passes)
-    damage_model = YOLO(os.path.join(settings.BASE_DIR, "models", "best.pt"))
-    damage_results = damage_model.predict(img_path, conf=0.01, imgsz=1080, save=False)
-    result = damage_results[0]
-
-    DAMAGE_CLASSES = {"damage"}
-    drawn_boxes = 0
-
-    if result.boxes is not None:
-        for box, cls_id, conf in zip(result.boxes.xyxy, result.boxes.cls, result.boxes.conf):
-            class_name = damage_model.names[int(cls_id)].lower()
-            confidence = float(conf)
-            
-            if class_name in DAMAGE_CLASSES and confidence > 0.01:
-                drawn_boxes += 1
-                x1, y1, x2, y2 = map(int, box)
-                cv2.rectangle(img, (x1, y1), (x2, y2), (255, 0, 0), 2)
-                cv2.putText(
-                    img, f"Damaged Region {confidence:.2f}", (x1, y1 - 10),
-                    cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 0, 0), 2
-                )
-
-    product.detection_status = "damaged" if drawn_boxes > 0 else "undamaged"
-
-    output_dir = os.path.join(settings.MEDIA_ROOT, "user_products", "detected")
-    os.makedirs(output_dir, exist_ok=True)
-    output_name = f"detected_{uuid.uuid4().hex}.jpg"
-    output_path = os.path.join(output_dir, output_name)
-
-    cv2.imwrite(output_path, img)
-    product.detected_image = f"user_products/detected/{output_name}"
-    product.save()
-
     return render(request, "detection.html", {
-        "detected_image": product.detected_image.url,
-        "status": product.detection_status
+        "detected_image": product.detected_image.url if product.detected_image else product.original_image.url,
+        "status": product.detection_status,
     })
-
 from .models import UserProduct
 from django.db.models import Q
 def product_detail(request, id):
